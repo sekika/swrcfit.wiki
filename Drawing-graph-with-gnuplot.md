@@ -59,7 +59,10 @@ It specifies the font size of all the text in the figure.
 ```
 showlabel=0; # showlabel=1; show label. showlabel=0; otherwise.
 xlab="Suction"; # X label
-ylab="Volumetric water content"; # Y labe
+ylab="Volumetric water content"; # Y label
+```
+These variables controls the output of labels at x and y axes. Labels are now shown by default.
+```
 Mlab="Measured"; # legend for measured data
 BClab="Brooks and Corey (1964)"; # legend for BC model
 VGlab="van Genuchten (1980)"; # legend for VG model
@@ -67,6 +70,7 @@ LNlab="Kosugi (1996)"; # legend for LN model
 DBlab="Durner (1994)"; # legend for DB model
 BLlab="Seki (2007)"; # legend for BL model
 ```
+These are for the text of the legend.
 ```
 Mpl="bo"; # Format arguments for measured plot.
 msize=5; # Marker size for measured plot
@@ -79,3 +83,4 @@ These are setting of [format arguments](https://www.gnu.org/software/octave/doc/
 ```
 linewidth=1.5; # Line width of fitting curves
 ```
+It specifies the line width of fitting curves.
