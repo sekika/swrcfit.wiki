@@ -6,7 +6,7 @@
 * Multiple setting files (up to 3)
 
 ## Question
-* (Here)[https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion]
+* [Here](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
 
 ## Issue
 ### Supressing CONVERGENCE NOT ACHIEVED
