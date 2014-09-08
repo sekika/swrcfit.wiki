@@ -16,20 +16,29 @@ For example, when you install octave on Mac with homebrew, environmental variabl
 I am not verifying all the possible environment. If you have information on installing octave to use gnuplot, please add information directly here.
 
 ## Setting of plot
-Setting of plot can be written in the setting file.
+Setting of plot can be written in the setting file. In this section, parameters for plot is shown with default setting.
 
 ```
-# Setting of plot (experimental)
 fig=0; # fig=0; no figure. fig=1; output figure on terminal and/or file
+```
+At first, the parameter fig should be set to fig=1 to show figure.
+
+```
 showfig=0; # showfig=1; show figure on terminal. showfig=0; otherwise.
+```
+When showfig=1 is set, figure is shown at your terminal. This is valid only when terminal is correctly set as described in the previous section. When this option is set, swrcfit stops when it shows a figure, swrcfit pauses and with a message "Hit return key to finish." When you hit return key, the figure disappears and the swrcfit proceeds.
+
+```
 figure="fig.png"; # Filename of the figure of unimodal models.
 figure2="fig2.png"; # Filename of the figure of bimodal models.
 figsize=3; # Figure. figsize=1; 320x240, 2; 480x360, 3; 640x480
-
+```
+```
 smooth=300; # Smoothness of the fitted line
 showgrid=0; # showgrid=1; show grid, showgrid=0; otherwise.
 ax=0; # Type of x axis. ax=0; automatic, ax=1; normal, ax=2; log
-
+```
+```
 # Text
 fontsize=16; # Font size
 showlabel=0; # showlabel=1; show label. showlabel=0; otherwise.
@@ -41,7 +50,8 @@ VGlab="van Genuchten (1980)"; # legend for VG model
 LNlab="Kosugi (1996)"; # legend for LN model
 DBlab="Durner (1994)"; # legend for DB model
 BLlab="Seki (2007)"; # legend for BL model
-
+```
+```
 # Format arguments of plots
 # See https://www.gnu.org/software/octave/doc/interpreter/Two_002dDimensional-Plots.html
 Mpl="bo"; # Format arguments for measured plot.
