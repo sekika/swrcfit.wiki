@@ -12,4 +12,4 @@
 ```
  if (~cvg) disp(' CONVERGENCE NOT ACHIEVED! '); endif
 ```
-* Or by simply invoking swrcfit with `swrcfit filename | grep -v CON` would be enough
+* Or simply invoking swrcfit with `swrcfit filename | grep -v CON` would be enough
