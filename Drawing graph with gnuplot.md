@@ -58,7 +58,7 @@ mcol="b"; # Marker face color for measured plot
 BCpl="k-"; VGpl="r-"; LNpl="b-"; # Format arguments for BC, VG, LN models
 DBpl="r-"; BLpl="b-"; # Format arguments for DB, BL models
 ```
-These are setting of [format arguments)[https://www.gnu.org/software/octave/doc/interpreter/Two_002dDimensional-Plots.html].
+These are setting of [format arguments](https://www.gnu.org/software/octave/doc/interpreter/Two_002dDimensional-Plots.html).
 
 ```
 linewidth=1.5; # Line width of fitting curves
