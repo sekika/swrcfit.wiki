@@ -1,6 +1,6 @@
 # swrcfit wiki
 
-## Features in developing code (master branch of GitHub repository)
+## Features in [developing code](https://github.com/sekika/swrcfit)
 * [[Drawing graph with gnuplot]]
 * Read $HOME/.swrcfitrc and ./setting.txt first
 * Multiple setting files (up to 3)
