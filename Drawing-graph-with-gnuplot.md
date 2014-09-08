@@ -1,0 +1,53 @@
+The feature of [SWRC Fit](https://github.com/sekika/swrcfit/) to draw graph with gnuplot is under development. It is now only available in the developing code available from github master repository. It requires that octave is installed in your system so that gnuplot can be properly used.
+
+## Cheking if gnuplot is properly installed
+In your Octave shell, type
+```
+plot(sqrt(0:100))
+```
+and see if you can see a figure of y=x^(1/2) from x=0 to 100. If you can see it, it is properly installed and you can use the plot feature of swrcfit. If you cannot, there are 3 possibility.
+
+1. Gnuplot is not installed in your system.
+2. Octave is not installed to use gnuplot.
+3. Environmental variable is not set to use proper terminal.
+
+For example, when you install octave on Mac with homebrew, environmental variable GNUTERM should be set (confirm by typing `brew cat octave | grep GNUTERM`).
+
+I am not verifying all the possible environment. If you have information on installing octave to use gnuplot, please add information directly here.
+
+## Setting of plot
+Setting of plot can be written in the setting file.
+
+```
+# Setting of plot (experimental)
+fig=0; # fig=0; no figure. fig=1; output figure on terminal and/or file
+showfig=0; # showfig=1; show figure on terminal. showfig=0; otherwise.
+figure="fig.png"; # Filename of the figure of unimodal models.
+figure2="fig2.png"; # Filename of the figure of bimodal models.
+figsize=3; # Figure. figsize=1; 320x240, 2; 480x360, 3; 640x480
+
+smooth=300; # Smoothness of the fitted line
+showgrid=0; # showgrid=1; show grid, showgrid=0; otherwise.
+ax=0; # Type of x axis. ax=0; automatic, ax=1; normal, ax=2; log
+
+# Text
+fontsize=16; # Font size
+showlabel=0; # showlabel=1; show label. showlabel=0; otherwise.
+xlab="Suction"; # X label
+ylab="Volumetric water content"; # Y labe
+Mlab="Measured"; # legend for measured data
+BClab="Brooks and Corey (1964)"; # legend for BC model
+VGlab="van Genuchten (1980)"; # legend for VG model
+LNlab="Kosugi (1996)"; # legend for LN model
+DBlab="Durner (1994)"; # legend for DB model
+BLlab="Seki (2007)"; # legend for BL model
+
+# Format arguments of plots
+# See https://www.gnu.org/software/octave/doc/interpreter/Two_002dDimensional-Plots.html
+Mpl="bo"; # Format arguments for measured plot.
+msize=5; # Marker size for measured plot
+mcol="b"; # Marker face color for measured plot
+BCpl="k-"; VGpl="r-"; LNpl="b-"; # Format arguments for BC, VG, LN models
+DBpl="r-"; BLpl="b-"; # Format arguments for DB, BL models
+linewidth=1.5; # Line width of fitting curves
+```
