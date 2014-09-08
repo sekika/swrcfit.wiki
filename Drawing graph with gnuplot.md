@@ -29,7 +29,7 @@ showfig=0; # showfig=1; show figure on terminal. showfig=0; otherwise.
 When showfig=1 is set, figure is shown at your terminal. This is valid only when terminal is correctly set as described in the previous section. When this option is set, swrcfit stops when it shows a figure, swrcfit pauses and with a message "Hit return key to finish." When you hit return key, the figure disappears and the swrcfit proceeds.
 
 ```
-figure="unimodal.png"; # Filename of the figure of unimodal models.
+figure="swrc.png"; # Filename of the figure of unimodal models.
 figure2="bimodal.png"; # Filename of the figure of bimodal models.
 ```
 These are filenames of the output figure. Different name of unimodal and bimodel models can be specified. If same names are specified and both models are calculated, the latter overwrites the former. To supress the output to file, set `figure=""` and `figure2=""`. The format of the file is automatically selected from the extention of the filename. Octave can produce png, jpg, ps, eps, emf, pdf, svg, and several other file formats, as shown in [-ddevice option of print function](http://www.gnu.org/software/octave/doc/interpreter/Printing-and-Saving-Plots.html), but depending on your installation, some file formats might not be available.
