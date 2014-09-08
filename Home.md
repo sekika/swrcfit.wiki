@@ -5,6 +5,6 @@
 * Read $HOME/.swrcfitrc and ./setting.txt first
 * Multiple setting files (up to 3)
 
-## 
+## Issue
 * UNSODA 4800 (Loam) with bimodal model:  CONVERGENCE NOT ACHIEVED! in DB model. How to supress output? In web, comment out was used. [This trick](http://stackoverflow.com/questions/8260619/how-can-i-suppress-the-output-of-a-command-in-octave) did not work. Maybe just to edit the source code of leasqr.m.
 
