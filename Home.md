@@ -5,6 +5,9 @@
 * Read $HOME/.swrcfitrc and ./setting.txt first
 * Multiple setting files (up to 3)
 
+## Question
+* (Here)[https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion]
+
 ## Issue
 ### Supressing CONVERGENCE NOT ACHIEVED
 * UNSODA 4800 (Loam) with bimodal model:  CONVERGENCE NOT ACHIEVED! in DB model. How to supress output? In the SWRC Fit web, the output was commented out. [This trick](http://stackoverflow.com/questions/8260619/how-can-i-suppress-the-output-of-a-command-in-octave) did not work.
