@@ -1,1 +1,1 @@
-* Drawing figure with gnuplot
+# Drawing figure with gnuplot
