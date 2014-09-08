@@ -32,7 +32,7 @@ When showfig=1 is set, figure is shown at your terminal. This is valid only when
 figure="fig.png"; # Filename of the figure of unimodal models.
 figure2="fig2.png"; # Filename of the figure of bimodal models.
 ```
-These are filenames of the output figure. Different name of unimodal and bimodel models can be specified. If same names are specified and both models are calculated, the latter overwrites the former. To supress the output to file, set `figure=""` and `figure2=""`. The format of the file is automatically selected from the extention of the filename. Octave can produce png, jpg, ps, eps, emf, pdf, svg, and several other file formats, as shown in (Function File: print)[http://www.gnu.org/software/octave/doc/interpreter/Printing-and-Saving-Plots.html], but depending on your installation, some file formats might not be available.
+These are filenames of the output figure. Different name of unimodal and bimodel models can be specified. If same names are specified and both models are calculated, the latter overwrites the former. To supress the output to file, set `figure=""` and `figure2=""`. The format of the file is automatically selected from the extention of the filename. Octave can produce png, jpg, ps, eps, emf, pdf, svg, and several other file formats, as shown in [-ddevice option of print function](http://www.gnu.org/software/octave/doc/interpreter/Printing-and-Saving-Plots.html), but depending on your installation, some file formats might not be available.
 
 ```
 figsize=3; # Figure. figsize=1; 320x240, 2; 480x360, 3; 640x480
