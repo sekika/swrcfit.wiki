@@ -1,4 +1,4 @@
 # swrcfit wiki
 
 ## Developing feature
-* [[gnuplot]]
+* [[draw graph]]
