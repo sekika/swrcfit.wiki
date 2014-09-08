@@ -37,16 +37,26 @@ These are filenames of the output figure. Different name of unimodal and bimodel
 ```
 figsize=3; # Figure. figsize=1; 320x240, 2; 480x360, 3; 640x480
 ```
+It specifies the size of the figure.
 ```
 smooth=300; # Smoothness of the fitted line
+```
+When smooth=300 is specified, 300 points are calculated for fitting curve. The larger value makes smoothier figure and smaller value makes faster calculation.
+```
 showgrid=0; # showgrid=1; show grid, showgrid=0; otherwise.
 ```
+You can show grid on the figure.
 ```
 ax=0; # Type of x axis. ax=0; automatic, ax=1; normal, ax=2; log
 ```
+It selects the type of x axis, whether it is normal axis or logarithm axis. With the deefault setting of ax=0, swrcfit automatically decides the type.
+
+From here, settig of the text in the figure are shown.
 ```
-# Text
 fontsize=16; # Font size
+```
+It specifies the font size of all the text in the figure.
+```
 showlabel=0; # showlabel=1; show label. showlabel=0; otherwise.
 xlab="Suction"; # X label
 ylab="Volumetric water content"; # Y labe
