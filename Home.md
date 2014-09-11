@@ -8,7 +8,7 @@
 * [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
 
 ----
-## Note for myself
+## Personal note for author
 
 ### Issues for next release
 * Write README.ja.md
