@@ -1,9 +1,11 @@
 # swrcfit wiki
 
-## Features in [developing code](https://github.com/sekika/swrcfit)
+## Document
+* [[Drawing graph with gnuplot]]
 
-## Question
-* [Here](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
+## Link
+* [Developing code](https://github.com/sekika/swrcfit)
+* [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
 
 ----
 ## Note for myself
