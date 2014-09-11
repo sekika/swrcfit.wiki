@@ -66,4 +66,6 @@ For stable release
 * -W option will become similar to --no-window-system option: [patch](http://hg.savannah.gnu.org/hgweb/octave/rev/8d188159ce5f) on 19 Jun 2013
 * Rewriting to `#!/usr/bin/octave -qf --no-window-system` doesn't work.
 * warning: print.m: epstool binary is not available. Some output formats are not available. (when using gnuplot on server)
-
+* warning: print.m: fig2dev binary is not available. Some output formats are not available.
+* warning: print.m: pstoedit binary is not available.
+* `aptitude install epstool fig2ps pstoedit` => OK
