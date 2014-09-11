@@ -17,7 +17,7 @@
 * Change version in README.md
 * Write updated feature in README.md, if any
 * `git add ChangeLog swrcfit README.md; git commit -m "Release"; git push`
-* Check files and permission with `git ls-tree HEAD`
+* Check files and permission with `git ls-tree HEAD`. Install.sh and swrcfit = 100755, others = 100644.
 * `git ls-tree HEAD | wc` => 12
 ```
 rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit /usr/local/share/swrcfit/example/swrc.txt
