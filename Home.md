@@ -44,6 +44,7 @@ sudo rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit ~/git/swr
 * `swrcfit -v`
 
 For stable release
+* Check update of http://seki.webmasters.gr.jp/swrc/install.txt
 * Check with Windows machine. [Quick install guide](https://github.com/sekika/swrcfit/blob/master/README.md#quick-installation-guide)
 * Update download at sourceforge and alternative download
 * Edit sourceforge web
