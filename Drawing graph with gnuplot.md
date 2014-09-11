@@ -13,6 +13,8 @@ and see if you can see a figure of y=x^(1/2) from x=0 to 100. If you can see it,
 
 For example, when you install octave on Mac with homebrew, environmental variable GNUTERM should be set (confirm by typing `brew cat octave | grep GNUTERM`).
 
+If you cannot directly view the gnuplot figure on the screen, you might be able to create figure files.
+
 I am not verifying all the possible environment. If you have information on installing octave to use gnuplot, please add information directly here.
 
 ## Setting of plot
