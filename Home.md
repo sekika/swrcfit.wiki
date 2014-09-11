@@ -12,6 +12,7 @@
 ### Issues for next release
 * Write README.ja.md
 * Write about homebrew installation if accepted
+* Rewrite cgi to `octave -qf --no-window-system swrcfit`?
 
 ### How to release
 * Write ChangeLog
