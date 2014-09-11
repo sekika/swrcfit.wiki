@@ -10,7 +10,8 @@
 * Write ChangeLog and commit
 * Change version parameter in swrcfit and commit
 * Change version in README.md and commit
-* Check files and permission with `git ls-tree HEAD Install.sh`
+* Check files and permission with `git ls-tree HEAD`
+* `git ls-tree HEAD | wc` => 12
 ```
 brew uninstall swrcfit; brew install --HEAD swrcfit
 swrcfit -v
