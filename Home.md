@@ -16,6 +16,7 @@
 * `brew uninstall swrcfit; brew install --HEAD swrcfit`
 * `swrcfit -v`
 * `swrcfit /usr/local/share/swrcfit/example/swrc.txt`
+* https://github.com/sekika/swrcfit/releases
 * `brew edit swrcfit`: Change URL
 * `brew uninstall swrcfit; brew install swrcfit`: Change sha1 and try again
 * commit change of `/usr/local/Library/Formula/swrcfit.rb` to sekika/fav or homebrew/science
