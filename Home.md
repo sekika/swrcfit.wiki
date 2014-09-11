@@ -17,6 +17,9 @@
 * `swrcfit -v`
 * `swrcfit /usr/local/share/swrcfit/example/swrc.txt`
 * https://github.com/sekika/swrcfit/releases
+* Log in to web interface. Get the latest release and unpack.
+* sudo ./Install.sh
+* Check http://purl.org/net/swrc/
 * `brew edit swrcfit`: Change URL
 * `brew uninstall swrcfit; brew install swrcfit`: Change sha1
 * `brew install swrcfit`
