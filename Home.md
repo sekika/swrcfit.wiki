@@ -10,6 +10,7 @@
 * Write ChangeLog
 * Change version parameter in swrcfit
 * Change version in README.md
+* Write updated feature in README.md, if any
 * `git add ChangeLog swrcfit README.md; git commit -m "Release"; git push`
 * Check files and permission with `git ls-tree HEAD`
 * `git ls-tree HEAD | wc` => 12
