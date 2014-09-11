@@ -40,7 +40,7 @@ sudo rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit ~/git/swr
 * Commit change of `/usr/local/Library/Formula/swrcfit.rb` to local homebrew-fav repository
 * `git add swrcfit.rb; git commit -m "New version"; git push`
 * At another machine, if homebrew/science/swrcfit.rb is used, `brew uninstall swrcfit; brew install sekika/fav/swrcfit`
-* if sekika/fav is used, `brew update; brew upgrade;`
+* if sekika/fav is used, `brew update; brew upgrade`
 * `swrcfit -v`
 
 For stable release
