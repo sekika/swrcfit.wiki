@@ -5,7 +5,7 @@ In your Octave shell, type
 ```
 plot(sqrt(0:100))
 ```
-and see if you can see a figure of y=x^(1/2) from x=0 to 100. If you can see it, it is properly installed and you can use the plot feature of swrcfit. If you cannot, there are 3 possibility.
+and see if you can see a figure of y=x^(1/2) from x=0 to 100. If you can see it, it is properly installed and you can use the plot feature of swrcfit. If you cannot, there are several possibilities.
 
 1. Gnuplot is not installed in your system.
 2. Octave is not installed to use gnuplot.
