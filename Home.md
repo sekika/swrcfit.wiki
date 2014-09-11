@@ -6,6 +6,11 @@
 * [Here](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
 
 ## Note for myself
+
+### Issues for next release
+* Write README.ja.md
+* Write about homebrew tap if accepted
+
 ### How to release
 * Write ChangeLog
 * Change version parameter in swrcfit
