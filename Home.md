@@ -66,5 +66,4 @@ For stable release
 * -W option will become similar to --no-window-system option: [patch](http://hg.savannah.gnu.org/hgweb/octave/rev/8d188159ce5f) on 19 Jun 2013
 * Rewriting to `#!/usr/bin/octave -qf --no-window-system` doesn't work.
 * warning: print.m: epstool binary is not available. Some output formats are not available. (when using gnuplot on server)
-* GPL Ghostscript 9.05: **** Could not open the file img/swrc.png .
-* GPL Ghostscript 9.05: Unrecoverable error, exit code 1
+
