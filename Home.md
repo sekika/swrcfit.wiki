@@ -23,11 +23,12 @@
 * `brew edit swrcfit`: Change URL
 * `brew uninstall swrcfit; brew install swrcfit`: Change sha1
 * `brew install swrcfit`
-* commit change of `/usr/local/Library/Formula/swrcfit.rb` to sekika/fav or homebrew/science
+* Commit change of `/usr/local/Library/Formula/swrcfit.rb` to sekika/fav
 * At another machine, `brew update; brew upgrade; swrcfit -v`
 * Update download at sourceforge and alternative download
 * Edit sourceforge web
 * Announce at ML
+* Send pull request of swrcfit.rb to homebrew/science later
 
 ### Supressing CONVERGENCE NOT ACHIEVED
 * UNSODA 4800 (Loam) with bimodal model:  CONVERGENCE NOT ACHIEVED! in DB model. How to supress output? In the SWRC Fit web, the output was commented out. [This trick](http://stackoverflow.com/questions/8260619/how-can-i-suppress-the-output-of-a-command-in-octave) did not work.
