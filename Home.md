@@ -9,7 +9,7 @@
 
 ### Issues for next release
 * Write README.ja.md
-* Write about homebrew tap if accepted
+* Write about homebrew installation if accepted
 
 ### How to release
 * Write ChangeLog
