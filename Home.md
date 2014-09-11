@@ -25,8 +25,9 @@
 * `brew install swrcfit`
 * Commit change of `/usr/local/Library/Formula/swrcfit.rb` to local homebrew-fav repository
 * `git add swrcfit.rb; git commit -m "New version"; git push`
-* At another machine, if homebrew/science/swrcfit.rb is used, uninstall and `brew install sekika/fav/swrcfit.rb`
-* `brew update; brew upgrade; swrcfit -v`
+* At another machine, if homebrew/science/swrcfit.rb is used, `brew uninstall swrcfit; brew install sekika/fav/swrcfit`
+* if sekika/fav is used, `brew update; brew upgrade;`
+* `swrcfit -v`
 * Update download at sourceforge and alternative download
 * Edit sourceforge web
 * Announce at ML
