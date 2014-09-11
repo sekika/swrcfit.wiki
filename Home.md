@@ -19,6 +19,7 @@
 * `git add ChangeLog swrcfit README.md; git commit -m "Release"; git push`
 * Check files and permission with `git ls-tree HEAD`
 * `git ls-tree HEAD | wc` => 12
+* Remove leasqr.m and make sure that swrcfit does not work
 * `brew uninstall swrcfit; brew install --HEAD swrcfit`
 * `swrcfit -v`
 * `swrcfit /usr/local/share/swrcfit/example/swrc.txt`
