@@ -4,7 +4,6 @@
 * [[Drawing graph with gnuplot]]
 
 ## Link
-* [Developing code](https://github.com/sekika/swrcfit)
 * [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
 
 ----
