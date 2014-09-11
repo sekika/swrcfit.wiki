@@ -9,7 +9,8 @@ and see if you can see a figure of y=x^(1/2) from x=0 to 100. If you can see it,
 
 1. Gnuplot is not installed in your system.
 2. Octave is not installed to use gnuplot.
-3. Environmental variable is not set to use proper terminal.
+3. X server is not properly installed.
+4. Environmental variable is not set to use proper terminal.
 
 For example, when you install octave on Mac with homebrew, environmental variable GNUTERM should be set (confirm by typing `brew cat octave | grep GNUTERM`).
 
