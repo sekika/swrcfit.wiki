@@ -23,7 +23,7 @@
 rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit /usr/local/share/swrcfit/example/swrc.txt
 ```
  => confirm output of `error: 'dfdp' undefined`
-* `brew uninstall swrcfit; brew install ---verbose -HEAD swrcfit`
+* `brew uninstall swrcfit; brew install ---verbose --debug -HEAD swrcfit`
 * `swrcfit -v`
 * `swrcfit /usr/local/share/swrcfit/example/swrc.txt`
 * https://github.com/sekika/swrcfit/releases
