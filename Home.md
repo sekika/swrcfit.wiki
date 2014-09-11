@@ -7,9 +7,10 @@
 
 ## Note for myself
 ### How to release
-* Write ChangeLog and commit
-* Change version parameter in swrcfit and commit
-* Change version in README.md and commit
+* Write ChangeLog
+* Change version parameter in swrcfit
+* Change version in README.md
+* `git add ChangeLog swrcfit README.md; git commit -m "Release"; git push`
 * Check files and permission with `git ls-tree HEAD`
 * `git ls-tree HEAD | wc` => 12
 * `brew uninstall swrcfit; brew install --HEAD swrcfit`
