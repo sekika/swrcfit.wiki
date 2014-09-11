@@ -29,7 +29,7 @@ rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit /usr/local/sha
 * https://github.com/sekika/swrcfit/releases
 * Log in to web interface. Get the latest release and unpack.
 ```
-sudo rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit /usr/local/share/swrcfit/example/swrc.txt
+sudo rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit ~/git/swrcfit/swrc.txt
 ```
  => confirm output of `error: 'dfdp' undefined`
 * `sudo ./Install.sh; swrcfit -v`
