@@ -24,6 +24,7 @@ If you want to see figure on the screen, you have to
 
 Select your installation from the following.
 |Installation |Command to run in terminal|
+|-------------|--------------------------|
 |Install latest stable release |`brew install swrcfit`|
 |Install developing version |`brew install --HEAD swrcfit`|
 
