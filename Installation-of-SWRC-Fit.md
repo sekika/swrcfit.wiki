@@ -31,6 +31,11 @@ Select your installation from the following.
 |Upgrade to latest stable release|`brew update; brew upgrade swrcfit`|
 |Upgrade to latest developing version|`brew uninstall swrcfit; brew install --HEAD swrcfit`|
 
+To use the gnuplot plotting engine, you must set the environment variable GNUTERM. Valid choices include: 
+* GNUTERM=x11   # X windows must be installed
+* GNUTERM=qt    # gnuplot must have been compiled with Qt support
+* GNUTERM=aqua  # if you are using Aquaterm
+
 ### Linux
 1. Install octave, gnuplot and wget with
    [package manager](http://en.wikipedia.org/wiki/Package_management_system)
