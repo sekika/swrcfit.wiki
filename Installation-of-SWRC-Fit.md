@@ -52,7 +52,7 @@ In case the installation of package with this command fails, download these file
 * [\__plot_cmds__.m](http://sourceforge.net/p/octave/optim/ci/default/tree/inst/private/__plot_cmds__.m)
 * [\__do_user_interaction__.m](http://sourceforge.net/p/octave/optim/ci/default/tree/inst/private/__do_user_interaction__.m)
 
-### Installation of SWRC Fit
+### What Install.sh does
 
 After octave and necesssary package are installed, install swrcfit as follows.
 
