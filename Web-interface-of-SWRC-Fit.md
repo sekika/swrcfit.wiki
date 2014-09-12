@@ -5,15 +5,7 @@ retention curve. This is the screenshot of the user interface.
 ![User interface](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig2.png)
 
 The input data, i.e., the soil water retention curve, should be prepared
-[like this](https://raw.githubusercontent.com/sekika/swrcfit/master/swrc.txt)
-and copied and pasted in the textbox. It can also be selected from
-the sample soil water retention data in the UNSODA database (Nemes et al.,
-2001).
-
-The first column is the suction head and the second column is the
-volumetric water content, where space is used as a delimiter. For example;
-If you are using Microsoft Excel, copy the data from spreadsheet and
-paste in the textbox.
+lik this and copied and pasted in the textbox.
 
 ```
 0 0.2628
@@ -28,9 +20,18 @@ paste in the textbox.
 640 0.131
 1050 0.1159
 ```
+
+The first column is the suction head and the second column is the
+volumetric water content, where space is used as a delimiter. For example;
+If you are using Microsoft Excel, copy the data from spreadsheet and
+paste in the textbox.
+
 Lines beginning with "#" are regarded as comment and neglected.
 Any unit can be used as the input data, and the calculated data depends
 on the unit used as the input data.
+
+Input data can also be selected from the sample soil water retention data
+in the UNSODA database (Nemes et al., 2001).
 
 In other textboxes, the description of the soil sample, soil
 texture, and name can be written. The description written here appears
@@ -53,5 +54,17 @@ R<sup>2</sup> values and fitting curves. The description of the soil
 sample and the original data is also displayed in the results screen
 so that the users can print out and store all the necessary information.
 
-For those who might be interested, you can read [source code of the web
-interface](https://github.com/sekika/swrcfit-cgi).
+[Offline version of SWRC Fit](http://swrcfit.sourceforge.net/) allows
+users to set fitting conditions more flexibly than the web version.
+For example, users can set &theta;<sub>s</sub> as a constant value.
+It can also be used from other program so that automatic calculation
+of datasets is available. For such programming, the source code of this
+web interface may be of some help. Therefore, for those who might be
+interested, you can read
+[source code of the web interface](https://github.com/sekika/swrcfit-cgi).
+
+## Reference
+
+1. Nemes, A., M.G. Shaap, F.J. Leij, and J.H.M. Wosten: Description of
+   the unsaturated soil hydraulic database UNSODA version 2.0. J. Hydrol.
+   (Amsterdam) 251:151--162, 2001.
