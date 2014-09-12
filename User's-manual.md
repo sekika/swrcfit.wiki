@@ -6,3 +6,10 @@ Here is a list of user's manual of SWRC Fit for each version.
 * [Version 1.2](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.2.pdf) ([html](http://swrcfit.sourceforge.net/manual-1.2.html)) (2007-09-02)
 * [Version 1.1](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.1.pdf) (2007-06-05)
 * [Version 1.0](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.0.pdf) (2007-06-05)
+
+You can download supplemental files from here.
+
+* [swrc.xlsx](https://github.com/sekika/swrcfit/raw/master/swrc.xlsx) ... Microsoft Excel worksheets for checking the result.
+* [swrc.txt](https://github.com/sekika/swrcfit/raw/master/swrc.txt) ... Sample data
+* [result.txt](https://github.com/sekika/swrcfit/raw/master/result.txt) ... Sample result obtained from sample data
+* [ChangeLog](https://raw.githubusercontent.com/sekika/swrcfit/master/ChangeLog) ... Version history
