@@ -23,9 +23,7 @@ you can copy the data from spreadsheet.
 ```
 
 The first column is the suction head and the second column is the
-volumetric water content, where space is used as a delimiter. For example;
-
-Lines beginning with "#" are regarded as comment and neglected.
+volumetric water content, where space is used as a delimiter.
 Any unit can be used as the input data, and the calculated data depends
 on the unit used as the input data.
 
