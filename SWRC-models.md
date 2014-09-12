@@ -1,7 +1,7 @@
 SWRC (soil water retention curve) models which is implemented in SWRC Fit is as follows.
 
 |Model|Equation|Reference|
-|-----|--------|---------|-
+|-----|--------|---------|
 |BC |![equation](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/BC.png) |Brooks and Corey, 1964|
 |VG |![equation](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/BC.png) (m = 1-1/n) |van Genuchten, 1980|
 |LN |![equation](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/LN.png) |Kosugi, 1996|
