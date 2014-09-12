@@ -18,8 +18,8 @@ If you cannot directly view the gnuplot figure on the screen, you might be able 
 
 I am not verifying all the possible environment. If you have information on installing octave to use gnuplot, please add information directly here.
 
-## Setting of plot
-Setting of plot can be written in the setting file. In this section, parameters for plot is shown with default setting.
+## Figure options
+Figure options can be written in the setting file. In this section, parameters for plot is shown with default setting.
 
 ```
 fig=0; # fig=0; no figure. fig=1; output figure on terminal and/or file
