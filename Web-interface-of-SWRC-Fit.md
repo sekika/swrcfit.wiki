@@ -5,7 +5,7 @@ retention curve. This is the screenshot of the user interface.
 ![User interface](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig2.png)
 
 The input data, i.e., the soil water retention curve, should be prepared
-([like this](https://raw.githubusercontent.com/sekika/swrcfit/master/swrc.txt)
+[like this](https://raw.githubusercontent.com/sekika/swrcfit/master/swrc.txt)
 and copied and pasted in the textbox. It can also be selected from
 the sample soil water retention data in the UNSODA database (Nemes et al.,
 2001).
