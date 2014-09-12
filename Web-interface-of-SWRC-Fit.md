@@ -1,0 +1,57 @@
+The Web interface of the SWRC Fit (http://purl.org/net/swrc/) uses
+[SWRC Fit](http://swrcfit.sourceforge.net/) to calculate soil water
+retention curve. This is the screenshot of the user interface.
+
+![User interface](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig2.png)
+
+The input data, i.e., the soil water retention curve, should be prepared
+([like this](https://raw.githubusercontent.com/sekika/swrcfit/master/swrc.txt)
+and copied and pasted in the textbox. It can also be selected from
+the sample soil water retention data in the UNSODA database (Nemes et al.,
+2001).
+
+The first column is the suction head and the second column is the
+volumetric water content, where space is used as a delimiter. For example;
+If you are using Microsoft Excel, copy the data from spreadsheet and
+paste in the textbox.
+
+```
+0 0.2628
+20 0.237
+30 0.223
+40 0.211
+50 0.2035
+70 0.1855
+100 0.169
+200 0.151
+430 0.1399
+640 0.131
+1050 0.1159
+```
+Lines beginning with "#" are regarded as comment and neglected.
+Any unit can be used as the input data, and the calculated data depends
+on the unit used as the input data.
+
+In other textboxes, the description of the soil sample, soil
+texture, and name can be written. The description written here appears
+in the results screen. The calculation options of &theta;<sub>r</sub> = 0
+can be set by checking appropriate boxes. By default, only unimodal (BC,
+VG and LN) models are used, and when the users select the "Bimodal models"
+checkbox, bimodal (DB and BL) models will also be used. After that, the
+calculation starts by pressing the "Calculate" button.
+
+In the result screen, the result of the nonlinear fit is shown like this.
+
+![Result screen](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig3.png)
+
+ The models, equations, parameters, and R<sup>2</sup> values are
+shown in tabular form, and the fitting curves with measured data points
+are also shown in a graph. If the bimodal model is selected, the results
+of the bimodal models are shown separately. By looking at the results,
+the accuracy of the fit with different models can be compared in both
+R<sup>2</sup> values and fitting curves. The description of the soil
+sample and the original data is also displayed in the results screen
+so that the users can print out and store all the necessary information.
+
+For those who might be interested, you can read [source code of the web
+interface](https://github.com/sekika/swrcfit-cgi).
