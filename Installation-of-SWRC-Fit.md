@@ -1,3 +1,4 @@
+[Quick quide of installation](https://github.com/sekika/swrcfit/blob/master/README.md#how-to-install) is in the README file. Additional information is written here.
 
 First of all, if you are using Windows, install cygwin. It can be installed without cygwin with some workaround, but it is not documented here.
 
