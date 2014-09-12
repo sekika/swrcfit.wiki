@@ -28,6 +28,8 @@ Select your installation from the following.
 |-------------|--------------------------|
 |Latest stable release (currently 1.3)|`brew install swrcfit`|
 |Developing version |`brew install --HEAD swrcfit`|
+|Upgrade to latest stable release|`brew update; brew upgrade swrcfit`|
+|Upgrade to latest developing version|`brew uninstall swrcfit; brew install --HEAD swrcfit`|
 
 ### Linux
 1. Install octave, gnuplot and wget with
