@@ -20,7 +20,7 @@ If you want to see figure on the screen, you have to
 
 ### Mac OS X
 1. Install [Homebrew](http://brew.sh/). Read [requirement for homebrew](https://github.com/Homebrew/homebrew/wiki/Installation#requirements).
-2. `brew tap homebrew/science`
+2. Run this command in terminal: `brew tap homebrew/science`
 3. For installing latest stable release, `brew install swrcfit`. For installing developing version, `brew install --HEAD swrcfit`.
 
 ### Linux
