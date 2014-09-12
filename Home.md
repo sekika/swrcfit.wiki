@@ -2,6 +2,7 @@
 
 ## Document
 * [[User's manual]] and supplementary files
+* [[SWRC models]]
 * [[Installation of SWRC Fit]]
 * [[Drawing graph with gnuplot]]
 * [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
