@@ -18,7 +18,12 @@ If you want to see figure on the screen, you have to
 [set up Cygwin/X](http://x.cygwin.com/docs/ug/setup.html) and `startx` or
 `startxwin`. Without X server, you can create figure files.
 
-### Linux and Mac OS X
+### Mac OS X
+1. Install Homebrew.
+2. `brew tap homebrew/science`
+3. For installing latest stable release, `brew install swrcfit`. For installing developing version, `brew install --HEAD swrcfit`.
+
+### Linux
 1. Install octave, gnuplot and wget with
    [package manager](http://en.wikipedia.org/wiki/Package_management_system)
    that you are using. [Homebrew](http://brew.sh/) is recommended for
