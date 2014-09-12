@@ -1,9 +1,9 @@
 # swrcfit wiki
 
 ## Document
+* [[User's manual]] and supplementary files
 * [[Installation of SWRC Fit]]
 * [[Drawing graph with gnuplot]]
-* [[User's manual]] and supplementary files
 
 ## Link
 * [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
