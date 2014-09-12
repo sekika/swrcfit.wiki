@@ -19,6 +19,7 @@
 * Change version parameter in swrcfit
 * Change version in README.md
 * Write updated feature in README.md. If it is a stable release, rewrite the development status.
+* When releasing 2.0, rewrite the section of "Running the program", for reading default setting and 3 setting files.
 * `git add ChangeLog swrcfit README.md; git commit -m "Release"; git push`
 * Check files and permission with `git ls-tree HEAD`. Install.sh and swrcfit = 100755, others = 100644.
 * `git ls-tree HEAD | wc` => 9
