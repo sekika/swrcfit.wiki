@@ -17,3 +17,19 @@ Q(x)=1-&phi;(x), in which &phi;(x) is a normalized form of the
 cumulative normal distribution function. Please note that Q(x) is
 different from error function. Other parameters are soil hydraulic
 parameters to be optimized with swrcfit.
+
+## Unimodal models (BC, VG and LN)
+
+* Soil sample: Grenoble, France (UNSODA 4440)
+* Texture: Sand
+* Source: Haverkamp and Parlange, 1986
+
+![Figure](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/unsoda4440.png)
+
+## Bimodal models (DB and BL)
+
+* Soil sample: Lyss, Switzerland (UNSODA 2760)
+* Texture: Silty loam
+* Name: Richard et al., 1983
+
+![Figure](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/unsoda2760.png)
