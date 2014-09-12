@@ -33,3 +33,18 @@ parameters to be optimized with swrcfit.
 * Name: Richard et al., 1983
 
 ![Figure](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/unsoda2760.png)
+
+## Reference
+
+1. Brooks, R. H., and Corey, A.T.: Hydraulic properties of porous media.
+   Hydrol. Paper 3. Colorado State Univ., Fort Collins, CO, USA, 1964.
+2. Durner, W.: Hydraulic conductivity estimation for soils with
+   heterogeneous pore structure. Water Resour. Res., 30(2): 211--223, 1994.
+3. Kosugi, K.: Lognormal distribution model for unsaturated soil hydraulic
+   properties. Water Resour. Res. 32(9), 2697--2703, 1996.
+4. Seki, K. (2007) SWRC fit - a nonlinear fitting program with a water
+   retention curve for soils having unimodal and bimodal pore structure.
+   Hydrol. Earth Syst. Sci. Discuss., 4: 407-437.
+5. van Genuchten, M.T.: A closed-form equation for predicting the hydraulic
+   conductivity of unsaturated soils. Soil Sci. Soc. Am.  J. 44, 892--898,
+   1980.
