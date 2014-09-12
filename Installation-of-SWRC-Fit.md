@@ -23,10 +23,11 @@ If you want to see figure on the screen, you have to
 2. Run this command in terminal: `brew tap homebrew/science`
 
 Select your installation from the following.
+
 |Installation |Command to run in terminal|
 |-------------|--------------------------|
-|Install latest stable release |`brew install swrcfit`|
-|Install developing version |`brew install --HEAD swrcfit`|
+|Latest stable release |`brew install swrcfit`|
+|Developing version |`brew install --HEAD swrcfit`|
 
 ### Linux
 1. Install octave, gnuplot and wget with
