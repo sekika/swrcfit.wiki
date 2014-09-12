@@ -1,10 +1,42 @@
-This document is for version 1.3 and higher. For version 1.2 and before, refer to older [[user's manual]].
+This s installation instruction for SWRC Fit version 1.3 and higher. For version 1.2 and before, refer to older [[user's manual]].
 
-[Quick quide of installation](https://github.com/sekika/swrcfit/blob/master/README.md#how-to-install) is in the README file. Additional information is written here.
+## Installtion for each OS
 
-First of all, if you are using Windows, install cygwin. It can be installed without cygwin with some workaround, but it is not documented here.
+### Windows
+1. Install [cygwin](https://www.cygwin.com/)
+2. While installing cygwin, [choose cygwin packages](https://cygwin.com/cygwin-ug-net/setup-net.html#setup-packages) of `octave`, `gnuplot` and `wget`.
+3. Run cygwin
+4. In the cygwin terminal, download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases) by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz (downloaded file)`, `cd (directory of the unpacked package)`, and `./Install.sh`. You can run this entire 4th step by
+```
+wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
+```
 
-## GNU Octave and required packages
+Check if swrcfit is properly installed with `swrcfit swrc.txt` in the
+directory of the downloaded archive.
+
+If you want to see figure on the screen, you have to
+[set up Cygwin/X](http://x.cygwin.com/docs/ug/setup.html) and `startx` or
+`startxwin`. Without X server, you can create figure files.
+
+### Linux and Mac OS X
+1. Install octave, gnuplot and wget with
+   [package manager](http://en.wikipedia.org/wiki/Package_management_system)
+   that you are using. [Homebrew](http://brew.sh/) is recommended for
+    Mac OS X.
+2. Download the
+   [latest release of swrcfit](https://github.com/sekika/swrcfit/releases)
+   by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz
+   (downloaded file)`, `cd (directory of the unpacked package)`, and
+   `sudo ./Install.sh`. You can run this entire 2nd step by
+```
+wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
+```
+
+Check if swrcfit is properly installed by `swrcfit swrc.txt` in the
+directory of the downloaded archive.
+
+## Further information
+### GNU Octave and required packages
 
    SWRC Fit is written in GNU Octave, and therefore GNU Octave should be installed in the system. GNU Octave is a high-level language, primarily intended for numerical computations, available for downloading from the GNU Octave Website (http://www.gnu.org/software/octave/). The installation instructions are given in the Website. If you are using cygwin on Windows or some package manager, please install octave with it. GNU Octave works on various operating systems including Windows, Mac OS X, Linux and OS/2.
 
@@ -20,7 +52,7 @@ In case the installation of package with this command fails, download these file
 * [\__plot_cmds__.m](http://sourceforge.net/p/octave/optim/ci/default/tree/inst/private/__plot_cmds__.m)
 * [\__do_user_interaction__.m](http://sourceforge.net/p/octave/optim/ci/default/tree/inst/private/__do_user_interaction__.m)
 
-## Installation of SWRC Fit
+### Installation of SWRC Fit
 
 After octave and necesssary package are installed, install swrcfit as follows.
 
