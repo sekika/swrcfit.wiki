@@ -1,4 +1,4 @@
-This document is for version 1.3 and later. For version 1.2 and before, refer to older [[user's manual]].
+This document is for version 1.3 and higher. For version 1.2 and before, refer to older [[user's manual]].
 
 [Quick quide of installation](https://github.com/sekika/swrcfit/blob/master/README.md#how-to-install) is in the README file. Additional information is written here.
 
