@@ -32,7 +32,7 @@ Select your installation from the following.
 |Upgrade to latest developing version|`brew uninstall swrcfit; brew install --HEAD swrcfit`|
 
 For [[drawing graph with gnuplot]], you must set the environment variable GNUTERM. Valid choices include: 
-* GNUTERM=x11   # X windows must be installed
+* GNUTERM=x11   # X window must be installed
 * GNUTERM=qt    # gnuplot must have been compiled with Qt support
 * GNUTERM=aqua  # if you are using Aquaterm
 
