@@ -34,8 +34,7 @@ Select your installation from the following.
 ### Linux
 1. Install octave, gnuplot and wget with
    [package manager](http://en.wikipedia.org/wiki/Package_management_system)
-   that you are using. [Homebrew](http://brew.sh/) is recommended for
-    Mac OS X.
+   that you are using.
 2. Download the
    [latest release of swrcfit](https://github.com/sekika/swrcfit/releases)
    by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz
