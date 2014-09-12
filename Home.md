@@ -1,6 +1,7 @@
 # swrcfit wiki
 
 ## Document
+* [[Installation of SWRC Fit]]
 * [[Drawing graph with gnuplot]]
 
 ## Link
