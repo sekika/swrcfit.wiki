@@ -30,7 +30,7 @@ parameters to be optimized with swrcfit.
 
 * Soil sample: Lyss, Switzerland (UNSODA 2760)
 * Texture: Silty loam
-* Name: Richard et al., 1983
+* Source: Richard et al., 1983
 
 ![Figure](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/unsoda2760.png)
 
