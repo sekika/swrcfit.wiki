@@ -26,7 +26,7 @@ Select your installation from the following.
 
 |Installation |Command to run in terminal|
 |-------------|--------------------------|
-|Latest stable release |`brew install swrcfit`|
+|Latest stable release (currently 1.3)|`brew install swrcfit`|
 |Developing version |`brew install --HEAD swrcfit`|
 
 ### Linux
