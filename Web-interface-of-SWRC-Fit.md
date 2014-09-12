@@ -5,7 +5,8 @@ retention curve. This is the screenshot of the user interface.
 ![User interface](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig2.png)
 
 The input data, i.e., the soil water retention curve, should be prepared
-lik this and copied and pasted in the textbox.
+like this and copied and pasted in the textbox. If you are using Microsoft Excel,
+you can copy the data from spreadsheet.
 
 ```
 0 0.2628
@@ -23,8 +24,6 @@ lik this and copied and pasted in the textbox.
 
 The first column is the suction head and the second column is the
 volumetric water content, where space is used as a delimiter. For example;
-If you are using Microsoft Excel, copy the data from spreadsheet and
-paste in the textbox.
 
 Lines beginning with "#" are regarded as comment and neglected.
 Any unit can be used as the input data, and the calculated data depends
