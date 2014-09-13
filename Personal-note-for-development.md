@@ -2,7 +2,7 @@
 * Rewrite cgi to `octave -qf --no-window-system swrcfit`?
 * Use [eval](http://www.obihiro.ac.jp/~suzukim/masuda/octave/html/octave_51.html) if = is included in the SettingFilename?
 * Unlimited numbers of setting files? usage: [SettingFile]...
-* Update to GPL v3?
+* Update to GPL v3? COPYING in cgi
 * Write README.ja.md
 
 ### How to release
