@@ -37,6 +37,10 @@ figure2="bimodal.png"; # Filename of the figure of bimodal models.
 ```
 These are filenames of the output figure. Different name of unimodal and bimodel models can be specified. If same names are specified and both models are calculated, the latter overwrites the former. To supress the output to file, set `figure=""` and `figure2=""`. The format of the file is automatically selected from the extention of the filename. Octave can produce png, jpg, ps, eps, emf, pdf, svg, and several other file formats, as shown in [-ddevice option of print function](http://www.gnu.org/software/octave/doc/interpreter/Printing-and-Saving-Plots.html), but depending on your installation, some file formats might not be available.
 
+**Note**: When you specify file name from command line, the **quotation marks should be escaped**
+**with backslashes** `\`. Therefore, specifing `figure="swrc.eps"` from command line, the equation
+is `figure=\"swrc.eps\"`.
+
 ```
 figsize=3; # Size of figure. figsize=1; 320x240, 2; 480x360, 3; 640x480
 ```
