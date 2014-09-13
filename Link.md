@@ -1,4 +1,4 @@
-## git
+## Git
 * [Fork から Pull request まで](http://kik.xii.jp/archives/179)
 * [Rebase](http://liginc.co.jp/web/tool/79390)
 * [How To Open a Homebrew Pull Request (and get it merged)](https://github.com/Homebrew/homebrew/wiki/How-To-Open-a-Homebrew-Pull-Request-%28and-get-it-merged%29)
