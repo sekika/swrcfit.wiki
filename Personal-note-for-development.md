@@ -61,3 +61,8 @@ For stable release
 * warning: print.m: fig2dev binary is not available. Some output formats are not available.
 * warning: print.m: pstoedit binary is not available.
 * `aptitude install epstool fig2ps pstoedit` => OK
+
+## My gist
+* [chmod git](https://gist.github.com/sekika/b33c9228801b27897a79)
+* [HOmebrew-science update](https://gist.github.com/sekika/d3ba674ca4ca17660a32)
+* [Homebrew-science change commit](https://gist.github.com/sekika/2b7800be91c9d42abcca)
