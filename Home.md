@@ -9,12 +9,14 @@
 * [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
 
 ----
-## Personal note for development
+## [[Personal note for development]]
 
 ### Issues for next release
 * Write README.ja.md
 * Write about homebrew installation if accepted
 * Rewrite cgi to `octave -qf --no-window-system swrcfit`?
+* Use [eval](http://www.obihiro.ac.jp/~suzukim/masuda/octave/html/octave_51.html) if = is included in the file?
+* Unlimited numbers of setting files?
 
 ### How to release
 * Write ChangeLog
