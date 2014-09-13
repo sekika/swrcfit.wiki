@@ -1,7 +1,7 @@
 ### Issues for next release
 * Rewrite cgi to `octave -qf --no-window-system swrcfit`?
 * Use [eval](http://www.obihiro.ac.jp/~suzukim/masuda/octave/html/octave_51.html) if = is included in the SettingFilename?
-* Unlimited numbers of setting files?
+* Unlimited numbers of setting files? usage: [SettingFile]...
 * Write README.ja.md
 
 ### How to release
