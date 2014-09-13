@@ -1,6 +1,6 @@
-# swrcfit wiki
+# SWRC Fit Documents
 
-## Document
+## Documents for users
 * [[User's manual]] and supplementary files
 * [[SWRC models]]
 * [[Installation of SWRC Fit]]
@@ -9,6 +9,6 @@
 * [[Web interface of SWRC Fit]]
 * [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
 
-## Development
+## For Development
 * [[Link]]
 * [[Personal note for development]]
