@@ -60,6 +60,19 @@ web interface may be of some help. Therefore, for those who might be
 interested, you can read
 [source code of the web interface](https://github.com/sekika/swrcfit-cgi).
 
+## Citation of this work
+
+Please cite this paper when you publish your work using SWRC Fit.
+
+* Seki, K. (2007) SWRC fit - a nonlinear fitting program with a water
+  retention curve for soils having unimodal and bimodal pore structure.
+  Hydrol. Earth Syst. Sci. Discuss., 4: 407-437.
+  [doi:10.5194/hessd-4-407-2007](http://dx.doi.org/10.5194/hessd-4-407-2007)
+
+[BibTeX](http://www.hydrol-earth-syst-sci-discuss.net/4/407/2007/hessd-4-407-2007.bib)
+and [EndNote](http://www.hydrol-earth-syst-sci-discuss.net/4/407/2007/hessd-4-407-2007.ris)
+files are also available.
+
 ## Reference
 
 1. Nemes, A., M.G. Shaap, F.J. Leij, and J.H.M. Wosten: Description of
