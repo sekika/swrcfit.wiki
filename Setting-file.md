@@ -60,7 +60,7 @@ variable. By default, initial value of &theta;<sub>s</sub>is set as
 the maximum value of the soil water content, and it is set as a
 variable, but it can be changed by editing this section. For example,
 for setting &theta;<sub>s</sub> = 0.35 as a constant, write
-`qsin=0.35; cqr=0;` in the setting file.
+`qsin=0.35; cqs=0;` in the setting file.
 
 ```
 qrin = min(y); # initial value of qr
