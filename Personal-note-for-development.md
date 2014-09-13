@@ -35,6 +35,7 @@ For stable release
 * Update download at sourceforge and alternative download
 * Edit sourceforge web
 * Announce at ML
+* remove `system "mkdir", bin`
 * Send pull request of swrcfit.rb to homebrew/science
 
 ### Supressing CONVERGENCE NOT ACHIEVED
