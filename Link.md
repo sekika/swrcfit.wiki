@@ -1,3 +1,6 @@
+## Octave
+* [GNU Octave manual](http://www.gnu.org/software/octave/doc/interpreter/)
+
 ## Git
 * [Fork から Pull request まで](http://kik.xii.jp/archives/179)
 * [Rebase](http://liginc.co.jp/web/tool/79390)
