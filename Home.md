@@ -4,6 +4,7 @@
 * [[User's manual]] and supplementary files
 * [[SWRC models]]
 * [[Installation of SWRC Fit]]
+* [[Setting file]]
 * [[Drawing graph with gnuplot]]
 * [[Web interface of SWRC Fit]]
 * [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
