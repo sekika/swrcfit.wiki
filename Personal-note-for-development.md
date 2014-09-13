@@ -25,7 +25,7 @@ rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit /usr/local/sha
 * Check http://purl.org/net/swrc/
 * At another machine, 
 ```
-wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
+brew uninstall swrcfit; wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 ```
 * `swrcfit -v`
 
