@@ -21,7 +21,7 @@ rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit /usr/local/sha
 * `swrcfit /usr/local/share/swrcfit/example/swrc.txt`
 * Copy [ChangeLog](https://github.com/sekika/swrcfit/blob/master/ChangeLog) and [draft a new release](https://github.com/sekika/swrcfit/releases)
 * Log in to web interface. `make swrcfit-rm` => confirm output of `error: 'dfdp' undefined`
-* `make swrcfit-new; swrcfit -v`
+* `make swrcfit-new`
 * Check http://purl.org/net/swrc/
 * `brew edit swrcfit`: Change URL
 * `brew uninstall swrcfit; brew install swrcfit`: Change sha1
