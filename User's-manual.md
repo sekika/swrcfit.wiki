@@ -7,6 +7,15 @@ Here is a list of user's manual of SWRC Fit for each version.
 * [Version 1.1](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.1.pdf) (2007-06-05)
 * [Version 1.0](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.0.pdf) (2007-06-05)
 
+Supplementary online documents are here.
+
+* [[SWRC models]]
+* [[Installation of SWRC Fit]]
+* [[Setting file]]
+* [[Drawing graph with gnuplot]]
+* [[Web interface of SWRC Fit]]
+* [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
+
 You can download supplemental files from here.
 
 * [swrc.xlsx](https://github.com/sekika/swrcfit/raw/master/swrc.xlsx) ... Microsoft Excel worksheets for checking the result.
