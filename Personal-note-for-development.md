@@ -23,13 +23,10 @@ rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit /usr/local/sha
 * Log in to web interface. `make swrcfit-rm` => confirm output of `error: 'dfdp' undefined`
 * `make swrcfit-new`
 * Check http://purl.org/net/swrc/
-* `brew edit swrcfit`: Change URL
-* `brew uninstall swrcfit; brew install swrcfit`: Change sha1
-* `brew install swrcfit`
-* Commit change of `/usr/local/Library/Formula/swrcfit.rb` to local homebrew-fav repository
-* `git add swrcfit.rb; git commit -m "New version"; git push`
-* At another machine, if homebrew/science/swrcfit.rb is used, `brew uninstall swrcfit; brew untap sekika/fav; brew install sekika/fav/swrcfit`
-* if sekika/fav is used, `brew update; brew upgrade`
+* At another machine, 
+```
+wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
+```
 * `swrcfit -v`
 
 For stable release
