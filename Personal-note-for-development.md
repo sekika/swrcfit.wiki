@@ -3,6 +3,7 @@
 * Use [eval](http://www.obihiro.ac.jp/~suzukim/masuda/octave/html/octave_51.html) if = is included in the SettingFilename?
 * Unlimited numbers of setting files?
 * usage: swrcfit [-v] DataFile [Setting]...
+* Move detailed description of setting file to wiki. Describe some examples of invoking with some setting in README.md.
 * Write README.ja.md
 
 ### How to release
