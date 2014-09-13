@@ -35,6 +35,9 @@ For stable release
 * Update download at sourceforge and alternative download
 * Edit sourceforge web
 * Announce at ML
+* brew edit swrcfit: Change URL
+* brew uninstall swrcfit; brew install swrcfit: Change sha1
+* brew install swrcfit
 * remove `system "mkdir", bin`
 * Send pull request of swrcfit.rb to homebrew/science
 
