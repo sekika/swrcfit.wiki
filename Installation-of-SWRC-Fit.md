@@ -1,4 +1,4 @@
-This is installation instruction for [SWRC Fit](http://swrcfit.sourceforge.net/) version 1.3 and higher. For version 1.2 and before, refer to older [[user's manual]].
+This is installation instruction for [SWRC Fit](http://swrcfit.sourceforge.net/) version 2.0-beta.6 and higher. For version 1.3 and before, refer to older [[user's manual]].
 
 ## Installtion for each OS
 
