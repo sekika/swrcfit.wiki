@@ -44,7 +44,7 @@ that you are using.
 |Fedora       | yum install octave-forge gnuplot wget|
 |Gentoo       | emerge --sync; emerge octave; emerge octave-forge wget|
 
-Download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases)
+Download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases),
 unpack the archive, and in the archive run
 ```
 ./configure; sudo make install
