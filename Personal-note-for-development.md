@@ -4,11 +4,12 @@
 * Write README.ja.md
 
 ### How to release
+* `git pull`
 * Write ChangeLog
 * Change version parameter in swrcfit
 * Change version in README.md
 * Write updated feature in README.md. If it is a stable release, rewrite the development status.
-* `git add ChangeLog swrcfit README.md; git commit -m "Release"; git push`
+* `git add ChangeLog swrcfit README.md; git commit -m "Release"; git push origin master`
 * Check files and permission with `git ls-tree HEAD`. Install.sh and swrcfit = 100755, others = 100644.
 * `git ls-tree HEAD | wc` => 9
 ```
