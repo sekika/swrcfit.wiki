@@ -34,15 +34,15 @@ Select your installation from the following.
 For [[drawing graph with gnuplot]], you must set the environment variable GNUTERM. You can choose from x11, qt and aqua. Set `GNUTERM=qt` for example.
 
 ### Linux
-Install octave, octave-forge or octave-optim, gnuplot and wget with
+Install octave, octave-forge or octave-optim and gnuplot with
 [package manager](http://en.wikipedia.org/wiki/Package_management_system)
 that you are using.
 
 |Distribution |Install|
 |-------------|-------|
-|Debian / Ubuntu | aptitude install octave-optim wget|
-|Fedora       | yum install octave-forge gnuplot wget|
-|Gentoo       | emerge --sync; emerge gnuplot; emerge octave; emerge octave-forge; emerge wget|
+|Debian / Ubuntu | aptitude install octave-optim|
+|Fedora       | yum install octave-forge gnuplot|
+|Gentoo       | emerge --sync; emerge gnuplot; emerge octave; emerge octave-forge|
 
 Download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases),
 unpack the archive, and in the archive run
