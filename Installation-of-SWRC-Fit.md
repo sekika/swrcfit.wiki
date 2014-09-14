@@ -40,7 +40,7 @@ that you are using.
 
 |Distribution |Install|
 |-------------|-------|
-|Debian / Ubuntu | aptitude install octave octave-optim gnuplot wget|
+|Debian / Ubuntu | aptitude install octave-optim wget|
 |Fedora       | yum install octave-forge gnuplot wget|
 |Gentoo       | emerge --sync; emerge gnuplot; emerge octave; emerge octave-forge; emerge wget|
 
