@@ -6,7 +6,7 @@ This is installation instruction for [SWRC Fit](http://swrcfit.sourceforge.net/)
 1. Install [cygwin](https://www.cygwin.com/)
 2. While installing cygwin, [choose cygwin packages](https://cygwin.com/cygwin-ug-net/setup-net.html#setup-packages) of `octave`, `gnuplot` and `wget`.
 3. Run cygwin. [Terminal emulator](http://en.wikipedia.org/wiki/Terminal_emulator) of [mintty](https://code.google.com/p/mintty/) starts. This is where you proceed rest of the installation and running process.
-4. In the terminal, download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases) by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz (downloaded file)`, `cd (directory of the unpacked package)`, and `./Install.sh`. You can run this entire 4th step by
+4. In the terminal, download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases) by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz (downloaded file)`, `cd (directory of the unpacked package)`, and `./configure; make install`. You can run this entire 4th step by
 ```
 wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 ```
@@ -34,14 +34,21 @@ Select your installation from the following.
 For [[drawing graph with gnuplot]], you must set the environment variable GNUTERM. You can choose from x11, qt and aqua. Set `GNUTERM=qt` for example.
 
 ### Linux
-1. Install octave, gnuplot and wget with
+1. Install octave, octave-forge or octave-optim, gnuplot and wget with
    [package manager](http://en.wikipedia.org/wiki/Package_management_system)
    that you are using.
+
+|Distribution |Install|
+|-------------|-------|
+|Debian / Ubuntu | aptitude install octave octave-forge gnuplot wget|
+|Fedora       | yum install octave-forge gnuplot wget|
+|Gentoo       | emerge --sync; emerge octave; emerge octave-forge wget|
+
 2. Download the
    [latest release of swrcfit](https://github.com/sekika/swrcfit/releases)
    by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz
    (downloaded file)`, `cd (directory of the unpacked package)`, and
-   `sudo ./Install.sh`. You can run this entire 2nd step by
+   `./configure; sudo make install`. You can run this entire 2nd step by
 ```
 wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 ```
