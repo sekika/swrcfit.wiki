@@ -40,7 +40,7 @@ For [[drawing graph with gnuplot]], you must set the environment variable GNUTER
 
 |Distribution |Install|
 |-------------|-------|
-|Debian / Ubuntu | aptitude install octave octave-forge gnuplot wget|
+|Debian / Ubuntu | aptitude install octave octave-optim gnuplot wget|
 |Fedora       | yum install octave-forge gnuplot wget|
 |Gentoo       | emerge --sync; emerge octave; emerge octave-forge wget|
 
