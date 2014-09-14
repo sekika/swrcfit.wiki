@@ -45,11 +45,9 @@ that you are using.
 |Gentoo       | emerge --sync; emerge octave; emerge octave-forge wget|
 
 Download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases)
-by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz
-(downloaded file)`, `cd (directory of the unpacked package)`, and
-`./configure; sudo make install`. You can run this entire 2nd step by
+unpack the archive, and in the archive run
 ```
-wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
+./configure; sudo make install
 ```
 
 Check if swrcfit is properly installed by `swrcfit swrc.txt` in the
