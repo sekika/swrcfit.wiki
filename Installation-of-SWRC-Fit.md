@@ -42,7 +42,7 @@ that you are using.
 |-------------|-------|
 |Debian / Ubuntu | aptitude install octave octave-optim gnuplot wget|
 |Fedora       | yum install octave-forge gnuplot wget|
-|Gentoo       | emerge --sync; emerge octave; emerge octave-forge wget|
+|Gentoo       | emerge --sync; emerge gnuplot; emerge octave; emerge octave-forge; emerge wget|
 
 Download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases),
 unpack the archive, and in the archive run
