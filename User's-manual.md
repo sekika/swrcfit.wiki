@@ -1,4 +1,4 @@
-Here is a list of user's manual of SWRC Fit for each version.
+Here is a list of user's manual of [SWRC Fit](http://swrcfit.sourceforge.net/) for each version.
 
 |Version |Date | English | Japanese|
 |--------|-----|---------|---------|
