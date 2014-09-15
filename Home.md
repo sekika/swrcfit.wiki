@@ -1,4 +1,4 @@
-# SWRC Fit Documents
+# SWRC Fit Online Documents
 
 ## Documents for users
 * [[User's manual]] and supplementary files
