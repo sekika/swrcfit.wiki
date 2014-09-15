@@ -1,6 +1,4 @@
 ### Issues for next release
-* Rewrite cgi to `octave -qf --no-window-system swrcfit`?
-* Rewrite cgi by using new calculation option
 * Write README.ja.md
 
 ### How to release
