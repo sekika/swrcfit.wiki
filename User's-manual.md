@@ -7,8 +7,8 @@ Here is a list of user's manual of SWRC Fit for each version.
 |2.0-beta.4|2014-09-11 |[README.md](https://github.com/sekika/swrcfit/blob/v2.0-beta.4/README.md)||
 |1.3     |2014-09-07 |[README.md](https://github.com/sekika/swrcfit/blob/v1.3/README.md)||
 |1.2     |2007-09-02 |[PDF](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.2.pdf), [HTML](http://swrcfit.sourceforge.net/manual-1.2.html) ||
-|1.1     |2007-06-05 |[PDF](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.1.pdf), [Paper](http://www.hydrol-earth-syst-sci-discuss.net/4/407/2007/hessd-4-407-2007.html) ||
-|1.0     |2007-06-05 |[PDF](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.0.pdf) |[論文PDF](https://js-soilphysics.com/data/pdf/105067.pdf)|
+|1.1 HESSD|2007-06-05 |[PDF](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.1.pdf), [Paper](http://www.hydrol-earth-syst-sci-discuss.net/4/407/2007/hessd-4-407-2007.html) ||
+|1.0 JJSSP|2007-06-05 |[PDF](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.0.pdf) |[論文PDF](https://js-soilphysics.com/data/pdf/105067.pdf)|
 
 You can download supplemental files from here.
 
