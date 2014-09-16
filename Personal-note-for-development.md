@@ -9,7 +9,7 @@
 * Write updated feature in README.md and README.ja.md. If it is a stable release, rewrite the development status.
 * `git add ChangeLog swrcfit README.md; git commit -m "Release"; git push origin master`
 * Check files and permission with `git ls-tree HEAD`. configure, Install.sh and swrcfit = 100755, others = 100644.
-* `git ls-tree HEAD | wc` => 11
+* `git ls-tree HEAD | wc` => 12
 ```
 rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit /usr/local/share/swrcfit/example/swrc.txt
 ```
