@@ -27,6 +27,7 @@ rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit /usr/local/sha
 brew uninstall swrcfit; wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 ```
 * `swrcfit -v`
+* For removing old tag: `tag="v2.0-beta.6"; git tag -d $tag; git push origin :$tag`
 
 For stable release
 * Check update of http://seki.webmasters.gr.jp/swrc/install.txt
