@@ -1,5 +1,5 @@
 ### Issues for next release
-* Write README.ja.md
+
 
 ### How to release
 * `git pull`
