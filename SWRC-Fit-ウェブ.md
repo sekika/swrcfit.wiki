@@ -1,8 +1,8 @@
-The Web interface of the SWRC Fit (http://purl.org/net/swrc/) uses
-[SWRC Fit](http://swrcfit.sourceforge.net/) to calculate soil water
-retention curve. This is the screenshot of the user interface.
+[SWRC Fit のウェブ版](http://purl.org/net/swrc/) は、
+[SWRC Fit](http://swrcfit.sourceforge.net/) を使って土壌水分特性曲線を回帰する。
+これが、入力画面である。
 
-![User interface](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig2.png)
+![入力画面](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig2.png)
 
 The input data, i.e., the soil water retention curve, should be prepared
 like this and copied and pasted in the textbox. If you are using Microsoft Excel,
