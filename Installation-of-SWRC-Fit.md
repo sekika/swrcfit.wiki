@@ -15,7 +15,7 @@ Check if swrcfit is properly installed with `swrcfit swrc.txt` in the
 directory of the downloaded archive.
 
 For [[drawing graph with gnuplot]], you have to
-[set up Cygwin/X](http://x.cygwin.com/docs/ug/setup.html) and `startx` or
+[set up Cygwin/X](http://x.cygwin.com/docs/ug/setup.html) and run `startx` or
 `startxwin`.
 
 ### Mac OS X
