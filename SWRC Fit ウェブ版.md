@@ -4,9 +4,8 @@
 
 ![入力画面](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig2.png)
 
-The input data, i.e., the soil water retention curve, should be prepared
-like this and copied and pasted in the textbox. If you are using Microsoft Excel,
-you can copy the data from spreadsheet.
+入力データは、次のような土壌水分特性データをテキストボックスに貼り付ける。
+Microsoft Excel のような表計算ソフトのスプレッドシートから、データをコピーしてそのまま貼り付けることができる。
 
 ```
 0 0.2628
@@ -22,13 +21,10 @@ you can copy the data from spreadsheet.
 1050 0.1159
 ```
 
-The first column is the suction head and the second column is the
-volumetric water content, where space is used as a delimiter.
-Any unit can be used as the input data, and the calculated data depends
-on the unit used as the input data.
+1列目はサクションヘッド、すなわち負圧で、2列目は体積含水率で、スペースで区切られている。
+入力データの単位は任意で、計算結果の単位は入力データの単位に依存する。
 
-Input data can also be selected from the sample soil water retention data
-in the UNSODA database (Nemes et al., 2001).
+入力データは、UNSODA データベース (Nemes et al., 2001) のサンプルデータから選ぶことができる。
 
 In other textboxes, the description of the soil sample, soil
 texture, and name can be written. The description written here appears
