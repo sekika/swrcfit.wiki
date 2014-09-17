@@ -16,7 +16,7 @@ directory of the downloaded archive.
 
 If you want to see figure on the screen, you have to
 [set up Cygwin/X](http://x.cygwin.com/docs/ug/setup.html) and `startx` or
-`startxwin`. Without X server, you can create figure files.
+`startxwin`.
 
 ### Mac OS X
 1. Install [Homebrew](http://brew.sh/). Read [requirement for homebrew](https://github.com/Homebrew/homebrew/wiki/Installation#requirements).
