@@ -1,10 +1,11 @@
-This is installation instruction for [SWRC Fit](http://swrcfit.sourceforge.net/) version 2.0-beta.6 and higher. For version 1.3 and before, refer to older [[user's manual]].
+[SWRC Fit](http://swrcfit.sourceforge.net/) バージョン 2.0-beta.6 以降のインストール方法です。
+バージョン 1.3 以前のインストール方法は、古いユーザーマニュアル ([[user's manual]]) を参照して下さい。
 
-## Installtion for each OS
+## OS ごとのインストール方法
 
 ### Windows
-1. Install [cygwin](https://www.cygwin.com/)
-2. While installing cygwin, [choose cygwin packages](https://cygwin.com/cygwin-ug-net/setup-net.html#setup-packages) of `octave`, `octave-optim`, `gnuplot`, `make` and `wget`.
+1. [Cygwin](https://www.cygwin.com/) をインスールする。
+2. Cygwin をインストール中に、[パッケージ選択](https://cygwin.com/cygwin-ug-net/setup-net.html#setup-packages) の画面で、 `octave` と `octave-optim`、 `gnuplot`、 `make` そして `wget` をインストールする。
 3. Run cygwin. [Terminal emulator](http://en.wikipedia.org/wiki/Terminal_emulator) of [mintty](https://code.google.com/p/mintty/) starts. This is where you proceed rest of the installation and running process.
 4. In the terminal, download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases) by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz (downloaded file)`, `cd (directory of the unpacked package)`, and `./configure; make install`. You can run this entire 4th step by
 ```
