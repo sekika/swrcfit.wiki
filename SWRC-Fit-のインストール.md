@@ -6,14 +6,13 @@
 ### Windows
 1. [Cygwin](https://www.cygwin.com/) をインスールする。
 2. Cygwin をインストール中に、[パッケージ選択](https://cygwin.com/cygwin-ug-net/setup-net.html#setup-packages) の画面で、 `octave` と `octave-optim`、 `gnuplot`、 `make` そして `wget` をインストールする。
-3. Cygwin を起動する。 [Terminal emulator](http://en.wikipedia.org/wiki/Terminal_emulator) of [mintty](https://code.google.com/p/mintty/) starts. This is where you proceed rest of the installation and running process.
-4. In the terminal, download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases) by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz (downloaded file)`, `cd (directory of the unpacked package)`, and `./configure; make install`. You can run this entire 4th step by
+3. Cygwin を起動する。[端末エミュレータ](http://ja.wikipedia.org/wiki/%E7%AB%AF%E6%9C%AB%E3%82%A8%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF)の [mintty](https://code.google.com/p/mintty/) が立ち上がる。この端末で、これからのインストール作業及び SWRC Fit の実行をする。
+4. [SWRC Fit の最新リリース](https://github.com/sekika/swrcfit/releases)を、端末で `wget (URL of the latest source code of tar.gz)` としてダウンローする。そして、 `tar xfvz (downloaded file)`、 `cd (directory of the unpacked package)`、 `./configure; make install` でインストールができる。この4番目の手順を、一括して次のコマンドで実行出来る。
 ```
 wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 ```
 
-Check if swrcfit is properly installed with `swrcfit swrc.txt` in the
-directory of the downloaded archive.
+ダウンロードしたディレクトリで `swrcfit swrc.txt` とすることで、インストールが成功したかどうかをチェック出来る。
 
 For [[drawing graph with gnuplot]], you have to
 [set up Cygwin/X](http://x.cygwin.com/docs/ug/setup.html) and run `startx` or
