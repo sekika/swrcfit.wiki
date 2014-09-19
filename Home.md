@@ -10,6 +10,7 @@
 * [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
 
 ## 日本語ドキュメント
+* [[SWRC Fit のインストール]]
 * [[SWRC Fit ウェブ版]]
 
 ## For Development
