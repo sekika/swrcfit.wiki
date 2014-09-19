@@ -6,7 +6,7 @@
 ### Windows
 1. [Cygwin](https://www.cygwin.com/) をインスールする。
 2. Cygwin をインストール中に、[パッケージ選択](https://cygwin.com/cygwin-ug-net/setup-net.html#setup-packages) の画面で、 `octave` と `octave-optim`、 `gnuplot`、 `make` そして `wget` をインストールする。
-3. Run cygwin. [Terminal emulator](http://en.wikipedia.org/wiki/Terminal_emulator) of [mintty](https://code.google.com/p/mintty/) starts. This is where you proceed rest of the installation and running process.
+3. Cygwin を起動する。 [Terminal emulator](http://en.wikipedia.org/wiki/Terminal_emulator) of [mintty](https://code.google.com/p/mintty/) starts. This is where you proceed rest of the installation and running process.
 4. In the terminal, download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases) by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz (downloaded file)`, `cd (directory of the unpacked package)`, and `./configure; make install`. You can run this entire 4th step by
 ```
 wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
