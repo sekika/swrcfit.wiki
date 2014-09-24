@@ -1,5 +1,5 @@
 ### Issues for next release
-
+* Count errors and exit
 
 ### How to release
 * `git pull`
