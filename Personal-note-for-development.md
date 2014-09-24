@@ -1,5 +1,5 @@
 ### Issues for next release
-* Count errors and exit
+* Minimum of axis smaller than hb
 
 ### How to release
 * `git pull`
