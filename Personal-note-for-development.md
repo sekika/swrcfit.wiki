@@ -65,4 +65,4 @@ For stable release
 
 ## Feature request
 * Fitting multiple samples simultaneously
-** What should be the format of input and output files?
+  * What should be the format of input and output files?
