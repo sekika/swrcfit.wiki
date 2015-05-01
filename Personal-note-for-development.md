@@ -62,3 +62,7 @@ For stable release
 * [chmod git](https://gist.github.com/sekika/b33c9228801b27897a79)
 * [HOmebrew-science update](https://gist.github.com/sekika/d3ba674ca4ca17660a32)
 * [Homebrew-science change commit](https://gist.github.com/sekika/2b7800be91c9d42abcca)
+
+## Feature request
+* Fitting multiple samples simultaneously
+** What should be the format of input and output files?
