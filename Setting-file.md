@@ -91,33 +91,26 @@ For setting &theta;<sub>r</sub> = 0.05 as a constant value, write
 
 ```
 adv=0; # adv=1; advanced output; adv=0; normal output;
+simple=0; # simple=1; simple output, simple=0; normal output
 ```
 
-This line controls the output mode; the parameter adv defines how
+These lines control the output mode. the parameter adv defines how
 the result is shown. The default value is adv=0, where only basic
 information is shown (normal mode), and when it is changed to adv=1,
 advanced information (correlation matrix and standard deviation) is
 also shown as a result (advanced mode).
 
-### New features in version 2.0
-
-   From version 2.0, several new features are available.
-   
-The first feature is to draw graph. You can control if you draw a graph
-on terminal or/and file, and how the graph look like, within the
-setting file. Detail is described here:
-https://github.com/sekika/swrcfit/wiki/Drawing-graph-with-gnuplot
-   
-The second feature is the option of simple output. It is controlled
-with the option of
-```
-simple=0; # simple=1; simple output, simple=0; normal output
-```
-when simple=1 is set, the output is only numbers, without showing
+When simple=1 is set, the output is only numbers, without showing
 variable names. It is therefore easy to call swrcfit from other program
 and get the result to parameters.
 
-The third feature is that swrcfit reads default setting files and
-multiple setting files can also be specified. The feature that equation
-can be directly specified from command line is also a new feature of
-version 2.0.
+```
+# Figure options (from version 2.0)
+```
+
+From these lines, parameters for drawing a graph is written.
+You can control if you draw a graph
+on terminal or/and file, and how the graph look like, in the section
+following from here. Detail is described here:
+https://github.com/sekika/swrcfit/wiki/Drawing-graph-with-gnuplot
+ 
