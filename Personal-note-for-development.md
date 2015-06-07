@@ -60,10 +60,3 @@ For stable release
 * [HOmebrew-science update](https://gist.github.com/sekika/d3ba674ca4ca17660a32)
 * [Homebrew-science change commit](https://gist.github.com/sekika/2b7800be91c9d42abcca)
 
-
-## Feature request
-* Fitting multiple samples simultaneously
-  * What should be the format of input and output files?
-* Drawing pore size distribution curve
-* Drawing unsaturated hydraulic conductivity curve
-* Implementing Fredlund and Xing (1994) model
