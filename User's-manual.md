@@ -9,6 +9,11 @@ Here is a list of user's manual of [SWRC Fit](http://swrcfit.sourceforge.net/) f
 |1.1 HESSD|2007-06-05 |[PDF](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.1.pdf), [Paper](http://www.hydrol-earth-syst-sci-discuss.net/4/407/2007/hessd-4-407-2007.html) ||
 |1.0 JJSSP|2007-06-05 |[PDF](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.0.pdf) |[論文PDF](https://js-soilphysics.com/data/pdf/105067.pdf)|
 
+You can download SWRC Fit of each version from here.
+- [https://sourceforge.net/projects/swrcfit/files/swrcfit/ All the stable releases]
+- [https://github.com/sekika/swrcfit/releases Releases after 1.3]
+- [https://github.com/sekika/swrcfit Latest development code form GitHub repository]
+
 You can download supplemental files from here.
 
 * [swrc.xlsx](https://github.com/sekika/swrcfit/raw/master/swrc.xlsx) ... Microsoft Excel worksheets for checking the result.
