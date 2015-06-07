@@ -112,5 +112,5 @@ From these lines, parameters for drawing a graph is written.
 You can control if you draw a graph
 on terminal or/and file, and how the graph look like, in the section
 following from here. Detail is described here:
-https://github.com/sekika/swrcfit/wiki/Drawing-graph-with-gnuplot
+[[Drawing graph with gnuplot]]
  
