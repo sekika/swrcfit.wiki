@@ -31,7 +31,7 @@ For stable release
 * Check with Windows machine. [Quick install guide](https://github.com/sekika/swrcfit/blob/master/README.md#quick-installation-guide)
 * Update download at sourceforge and alternative download
 * Edit sourceforge web
-* Announce at ML
+* Announce at Swrcfit-release ML
 * brew edit swrcfit: Change URL
 * brew uninstall swrcfit; brew install swrcfit: Change sha1
 * brew install swrcfit
