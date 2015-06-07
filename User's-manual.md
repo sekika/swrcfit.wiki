@@ -3,7 +3,7 @@ Here is a list of user's manual of [SWRC Fit](http://swrcfit.sourceforge.net/) f
 |Version |Date | English | Japanese|
 |--------|-----|---------|---------|
 |Developing |Today |[README.md](https://github.com/sekika/swrcfit/blob/master/README.md) |[README.ja.md](https://github.com/sekika/swrcfit/blob/master/README.ja.md)|
-|2.0     |2015-06-07 |[README.md](https://github.com/sekika/swrcfit/blob/v2.0/README.md)||
+|2.0     |2015-06-07 |[README.md](https://github.com/sekika/swrcfit/blob/v2.0/README.md)|[README.ja.md](https://github.com/sekika/swrcfit/blob/v2.0/README.ja.md)|
 |1.3     |2014-09-07 |[README.md](https://github.com/sekika/swrcfit/blob/v1.3/README.md)||
 |1.2     |2007-09-02 |[PDF](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.2.pdf), [HTML](http://swrcfit.sourceforge.net/manual-1.2.html) ||
 |1.1 HESSD|2007-06-05 |[PDF](https://github.com/sekika/swrcfit-web/raw/master/doc/manual-1.1.pdf), [Paper](http://www.hydrol-earth-syst-sci-discuss.net/4/407/2007/hessd-4-407-2007.html) ||
