@@ -1,4 +1,6 @@
 # Feature request
+You can always request me for something to be listed here. It will be implemented if you are lucky.
+
 * Fitting multiple samples simultaneously
   * What should be the format of input and output files?
 * Drawing pore size distribution curve
