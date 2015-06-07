@@ -14,5 +14,6 @@
 * [[SWRC Fit ウェブ版]]
 
 ## For Development
+* [[Feature request]]
 * [[Link]]
 * [[Personal note for development]]
