@@ -36,7 +36,7 @@ For stable release
 * brew uninstall swrcfit; brew install swrcfit: Change sha1
 * brew install swrcfit
 * remove `system "mkdir", bin`
-* [Send pull request](https://gist.github.com/sekika/2b7800be91c9d42abcca) of swrcfit.rb to homebrew/science ([History](https://github.com/Homebrew/homebrew-science/commits/master/swrcfit.rb))
+* [Send pull request](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md#how-to-open-a-homebrew-pull-request-and-get-it-merged) of swrcfit.rb to homebrew/science ([History](https://github.com/Homebrew/homebrew-science/commits/master/swrcfit.rb))
 * [Check pull request](https://github.com/Homebrew/homebrew-science/pulls)
 
 ### Supressing CONVERGENCE NOT ACHIEVED
