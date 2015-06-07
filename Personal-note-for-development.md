@@ -37,6 +37,7 @@ For stable release
 * brew install swrcfit
 * remove `system "mkdir", bin`
 * [Send pull request](https://gist.github.com/sekika/2b7800be91c9d42abcca) of swrcfit.rb to homebrew/science ([History](https://github.com/Homebrew/homebrew-science/commits/master/swrcfit.rb))
+* [Check pull request](https://github.com/Homebrew/homebrew-science/pulls)
 
 ### Supressing CONVERGENCE NOT ACHIEVED
 * UNSODA 4800 (Loam) with bimodal model:  CONVERGENCE NOT ACHIEVED! in DB model. How to supress output? In the SWRC Fit web, the output was commented out. [This trick](http://stackoverflow.com/questions/8260619/how-can-i-suppress-the-output-of-a-command-in-octave) did not work.
