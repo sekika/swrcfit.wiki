@@ -1,6 +1,3 @@
-### Issues for next release
-* Minimum of axis smaller than hb
-
 ### How to release
 * `git pull`
 * Write ChangeLog
