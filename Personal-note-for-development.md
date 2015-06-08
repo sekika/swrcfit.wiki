@@ -30,7 +30,8 @@ For stable release
 * Check update of http://seki.webmasters.gr.jp/swrc/install.txt
 * Check with Windows machine. [Quick install guide](https://github.com/sekika/swrcfit/blob/master/README.md#quick-installation-guide)
 * Update download at sourceforge and alternative download
-* Edit sourceforge web
+* Edit sourceforge web [Repository](https://github.com/sekika/swrcfit-web]
+** On jack, `ssh -t sf create` and make
 * brew edit swrcfit: Change URL
 * brew uninstall swrcfit; brew install swrcfit: Change sha256
 * brew install swrcfit
