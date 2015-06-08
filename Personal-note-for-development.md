@@ -32,9 +32,8 @@ For stable release
 * Update download at sourceforge and alternative download
 * Edit sourceforge web
 * brew edit swrcfit: Change URL
-* brew uninstall swrcfit; brew install swrcfit: Change sha1
+* brew uninstall swrcfit; brew install swrcfit: Change sha256
 * brew install swrcfit
-* remove `system "mkdir", bin`
 * [Send pull request](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md#how-to-open-a-homebrew-pull-request-and-get-it-merged) of swrcfit.rb to homebrew/science ([History](https://github.com/Homebrew/homebrew-science/commits/master/swrcfit.rb))
 * [Check pull request](https://github.com/Homebrew/homebrew-science/pulls)
 * [[Installation of SWRC Fit]] [[SWRC Fit のインストール]] Update version of homebrew
