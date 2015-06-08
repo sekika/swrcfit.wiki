@@ -31,13 +31,14 @@ For stable release
 * Check with Windows machine. [Quick install guide](https://github.com/sekika/swrcfit/blob/master/README.md#quick-installation-guide)
 * Update download at sourceforge and alternative download
 * Edit sourceforge web
-* Announce at Swrcfit-release ML
 * brew edit swrcfit: Change URL
 * brew uninstall swrcfit; brew install swrcfit: Change sha1
 * brew install swrcfit
 * remove `system "mkdir", bin`
 * [Send pull request](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md#how-to-open-a-homebrew-pull-request-and-get-it-merged) of swrcfit.rb to homebrew/science ([History](https://github.com/Homebrew/homebrew-science/commits/master/swrcfit.rb))
 * [Check pull request](https://github.com/Homebrew/homebrew-science/pulls)
+* [Installation of SWRC Fit]] Update version
+* Announce at Swrcfit-release ML
 
 ### Supressing CONVERGENCE NOT ACHIEVED
 * UNSODA 4800 (Loam) with bimodal model:  CONVERGENCE NOT ACHIEVED! in DB model. How to supress output? In the SWRC Fit web, the output was commented out. [This trick](http://stackoverflow.com/questions/8260619/how-can-i-suppress-the-output-of-a-command-in-octave) did not work.
