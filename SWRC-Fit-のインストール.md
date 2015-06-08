@@ -1,4 +1,4 @@
-[SWRC Fit](http://swrcfit.sourceforge.net/) バージョン 2.0-beta.6 以降のインストール方法です。
+[SWRC Fit](http://swrcfit.sourceforge.net/) バージョン 2.0 以降のインストール方法です。
 バージョン 1.3 以前のインストール方法は、古いユーザーマニュアル ([[user's manual]]) を参照して下さい。
 
 ## OS ごとのインストール方法
