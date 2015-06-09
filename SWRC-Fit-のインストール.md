@@ -19,7 +19,7 @@ wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 
 ### Mac OS X
 1. [Homebrew](http://brew.sh/) をインストールする。[Homebrew をインストールするための条件](https://github.com/Homebrew/homebrew/wiki/Installation#requirements)を確認しておくこと。
-2. ターミナルでこのコマンドを実行する。 `brew tap homebrew/science`
+2. ターミナルで次のコマンドを実行する。 `brew tap homebrew/science`
 
 次の表から、インストールの方法を選んでターミナルでコマンドを実行する。
 
