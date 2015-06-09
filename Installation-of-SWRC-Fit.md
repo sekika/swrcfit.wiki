@@ -19,7 +19,7 @@ For [[drawing graph with gnuplot]], you have to
 `startxwin`.
 
 ### Mac OS X
-1. Install [Homebrew](http://brew.sh/). Read [requirement for homebrew](https://github.com/Homebrew/homebrew/wiki/Installation#requirements).
+1. Install [Homebrew](http://brew.sh/). Read [requirement for homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#requirements).
 2. Run this command in terminal: `brew tap homebrew/science`
 
 Select your installation from the following.
