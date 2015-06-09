@@ -37,7 +37,7 @@ wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 
 |ディストリビューション |インストール方法|
 |-------------|-------|
-|Debian, Ubuntu and other Debian-based| aptitude install octave-optim|
+|Debian, Ubuntu その他 Debian から派生したもの| aptitude install octave-optim|
 |Fedora       | yum install octave-forge gnuplot|
 |Gentoo       | emerge --sync; emerge gnuplot; emerge octave; emerge octave-forge|
 
