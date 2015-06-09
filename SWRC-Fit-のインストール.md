@@ -14,9 +14,8 @@ wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 
 ダウンロードしたディレクトリで `swrcfit swrc.txt` とすることで、インストールが成功したかどうかをチェック出来る。
 
-For [[drawing graph with gnuplot]], you have to
-[set up Cygwin/X](http://x.cygwin.com/docs/ug/setup.html) and run `startx` or
-`startxwin`.
+[[グラフを描く|drawing graph with gnuplot]]ためには、
+[Cygwin/X をインストール](http://x.cygwin.com/docs/ug/setup.html)して、 `startx` あるいは `startxwin` を実行する必要があります。
 
 ### Mac OS X
 1. Install [Homebrew](http://brew.sh/). Read [requirement for homebrew](https://github.com/Homebrew/homebrew/wiki/Installation#requirements).
