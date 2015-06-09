@@ -15,22 +15,22 @@ wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 ダウンロードしたディレクトリで `swrcfit swrc.txt` とすることで、インストールが成功したかどうかをチェック出来る。
 
 [[グラフを描く|drawing graph with gnuplot]]ためには、
-[Cygwin/X をインストール](http://x.cygwin.com/docs/ug/setup.html)して、 `startx` あるいは `startxwin` を実行する必要があります。
+[Cygwin/X をインストール](http://x.cygwin.com/docs/ug/setup.html)して、 `startx` あるいは `startxwin` を実行する必要がある。
 
 ### Mac OS X
-1. Install [Homebrew](http://brew.sh/). Read [requirement for homebrew](https://github.com/Homebrew/homebrew/wiki/Installation#requirements).
-2. Run this command in terminal: `brew tap homebrew/science`
+1. [Homebrew](http://brew.sh/) をインストールする。[Homebrew をインストールするための条件](https://github.com/Homebrew/homebrew/wiki/Installation#requirements)を確認しておくこと。
+2. ターミナルでこのコマンドを実行する。 `brew tap homebrew/science`
 
-Select your installation from the following.
+次の表から、インストールの方法を選んでターミナルでコマンドを実行する。
 
-|Installation |Command to run in terminal|
+|インストール |コマンド|
 |-------------|--------------------------|
-|Latest stable release |`brew install swrcfit`|
-|Developing version |`brew install --HEAD swrcfit`|
-|Upgrade to latest stable release|`brew update; brew upgrade swrcfit`|
-|Upgrade to latest developing version|`brew uninstall swrcfit; brew install --HEAD swrcfit`|
+|最新安定板のインストール |`brew install swrcfit`|
+|開発中のコードをインストール |`brew install --HEAD swrcfit`|
+|最新安定板へのアップグレード|`brew update; brew upgrade swrcfit`|
+|開発中のコードへのアップグレード|`brew uninstall swrcfit; brew install --HEAD swrcfit`|
 
-For [[drawing graph with gnuplot]], you must set the environment variable GNUTERM. You can choose from x11, qt and aqua. Set `GNUTERM=qt` for example.
+[[Gluplot でグラフを描く|drawing graph with gnuplot]]ためには、環境変数 GNUTERM を x11, qt, aqua の中から選んで設定する必要がある。たとえば、 `GNUTERM=qt` のように設定する。
 
 ### Linux
 Install octave, octave-forge or octave-optim and gnuplot with
