@@ -33,27 +33,23 @@ wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 [[Gluplot でグラフを描く|drawing graph with gnuplot]]ためには、環境変数 GNUTERM を x11, qt, aqua の中から選んで設定する必要がある。たとえば、 `GNUTERM=qt` のように設定する。
 
 ### Linux
-Install octave, octave-forge or octave-optim and gnuplot with
-[package manager](http://en.wikipedia.org/wiki/Package_management_system)
-that you are using.
+使用している[パッケージ管理システム](http://ja.wikipedia.org/wiki/%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)で、octave, octave-forge または octave-optim と gnuplot をインストールする。
 
-|Distribution |Install|
+|ディストリビューション |インストール方法|
 |-------------|-------|
 |Debian, Ubuntu and other Debian-based| aptitude install octave-optim|
 |Fedora       | yum install octave-forge gnuplot|
 |Gentoo       | emerge --sync; emerge gnuplot; emerge octave; emerge octave-forge|
 
-Download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases),
-unpack the archive, and in the archive run
+[swrcfit の最新バージョン](https://github.com/sekika/swrcfit/releases)をダウンロードし、アーカイブを展開して、次のコマンドを実行する。
 ```
 ./configure; sudo make install
 ```
 
-Check if swrcfit is properly installed by `swrcfit swrc.txt` in the
-directory of the downloaded archive.
+SWRC Fit がインストールされたことを確認するためには、 `swrcfit swrc.txt` と実行する。
 
-## Further information
-### GNU Octave and required packages
+## 補足情報
+### GNU Octave とパッケージ
 
    SWRC Fit is written in GNU Octave, and therefore GNU Octave should be installed in the system. GNU Octave is a high-level language, primarily intended for numerical computations, available for downloading from the GNU Octave Website (http://www.gnu.org/software/octave/). The installation instructions are given in the Website. If you are using cygwin on Windows or some package manager, please install octave with it. GNU Octave works on various operating systems including Windows, Mac OS X, Linux and OS/2.
 
@@ -69,7 +65,7 @@ In case the installation of package with  `pkg install -forge struct optim` fail
 * [\__plot_cmds__.m](http://sourceforge.net/p/octave/optim/ci/default/tree/inst/private/__plot_cmds__.m)
 * [\__do_user_interaction__.m](http://sourceforge.net/p/octave/optim/ci/default/tree/inst/private/__do_user_interaction__.m)
 
-### What install script does
+### インストールスクリプトが実行していること
 
 After octave and necesssary package are installed, install swrcfit as follows.
 
