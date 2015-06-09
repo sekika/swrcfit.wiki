@@ -1,4 +1,4 @@
-### How to release
+## How to release
 * `git pull`
 * Write ChangeLog
 * Change version parameter in swrcfit
@@ -26,7 +26,7 @@ brew uninstall swrcfit; wget http://seki.webmasters.gr.jp/swrc/install.txt; sh i
 * `swrcfit -v`
 * For removing old tag: `tag="v2.0-beta.6"; git tag -d $tag; git push origin :$tag`
 
-For stable release
+## Stable release
 * Check update of http://seki.webmasters.gr.jp/swrc/install.txt
 * Check with Windows machine. [Quick install guide](https://github.com/sekika/swrcfit/blob/master/README.md#quick-installation-guide)
 * Update download at sourceforge and alternative download
