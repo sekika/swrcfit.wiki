@@ -1,5 +1,5 @@
 [SWRC Fit](http://swrcfit.sourceforge.net/jp/) バージョン 2.0 以降のインストール方法です。
-バージョン 1.3 以前のインストール方法は、古いユーザーマニュアル ([[user's manual]]) を参照して下さい。
+バージョン 1.3 以前のインストール方法は、[[古いユーザーマニュアル|user's manual]]を参照して下さい。
 
 ## OS ごとのインストール方法
 
@@ -7,7 +7,7 @@
 1. [Cygwin](https://www.cygwin.com/) をインスールする。
 2. Cygwin をインストール中に、[パッケージ選択](https://cygwin.com/cygwin-ug-net/setup-net.html#setup-packages) の画面で、 `octave` と `octave-optim`、 `gnuplot`、 `make` そして `wget` をインストールする。
 3. Cygwin を起動する。[端末エミュレータ](http://ja.wikipedia.org/wiki/%E7%AB%AF%E6%9C%AB%E3%82%A8%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF)の [mintty](https://code.google.com/p/mintty/) が立ち上がる。この端末で、これからのインストール作業及び SWRC Fit の実行をする。
-4. [SWRC Fit の最新リリース](https://github.com/sekika/swrcfit/releases)を、端末で `wget (URL of the latest source code of tar.gz)` としてダウンローする。そして、 `tar xfvz (downloaded file)`、 `cd (directory of the unpacked package)`、 `./configure; make install` でインストールができる。この4番目の手順を、一括して次のコマンドで実行出来る。
+4. [SWRC Fit の最新リリース](https://github.com/sekika/swrcfit/releases)を、端末で `wget (tar.gz ファイルのURL)` としてダウンロードする。そして、 `tar xfvz (ダウンロードしたファイル)`、 `cd (展開したパッケージのディレクトリ)`、 `./configure; make install` でインストールができる。この4番目の手順を、一括して次のコマンドで実行出来る。
 ```
 wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 ```
