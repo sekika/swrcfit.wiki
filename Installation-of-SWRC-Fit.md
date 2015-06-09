@@ -1,6 +1,6 @@
 This is installation instruction for [SWRC Fit](http://swrcfit.sourceforge.net/) version 2.0 and higher. For version 1.3 and before, refer to older [[user's manual]].
 
-## Installtion for each OS
+## Installation for each OS
 
 ### Windows
 1. Install [cygwin](https://www.cygwin.com/)
