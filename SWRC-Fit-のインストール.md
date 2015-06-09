@@ -18,7 +18,7 @@ wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 [Cygwin/X をインストール](http://x.cygwin.com/docs/ug/setup.html)して、 `startx` あるいは `startxwin` を実行する必要がある。
 
 ### Mac OS X
-1. [Homebrew](http://brew.sh/index_ja.html) をインストールする。[Homebrew をインストールするための条件](https://github.com/Homebrew/homebrew/wiki/Installation#requirements)を確認しておくこと。
+1. [Homebrew](http://brew.sh/index_ja.html) をインストールする。[Homebrew をインストールするための条件](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#requirements)を確認しておくこと。
 2. ターミナルで次のコマンドを実行する。 `brew tap homebrew/science`
 
 次の表から、インストールの方法を選んでターミナルでコマンドを実行する。
