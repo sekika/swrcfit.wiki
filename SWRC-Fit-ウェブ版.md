@@ -1,5 +1,5 @@
 [SWRC Fit のウェブ版](http://purl.org/net/swrc/index-ja.html) は、
-[SWRC Fit](http://swrcfit.sourceforge.net/jp/) を使って土壌水分特性曲線を回帰する。
+[SWRC Fit](http://swrcfit.sourceforge.net/jp/) を使って土壌水分特性曲線（水分保持曲線）を回帰する。
 これが、入力画面である。
 
 ![入力画面](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig2.png)
