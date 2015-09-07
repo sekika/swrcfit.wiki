@@ -25,10 +25,8 @@ wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 
 |インストール |コマンド|
 |-------------|--------------------------|
-|最新安定板のインストール |`brew install swrcfit`|
-|開発中のコードをインストール |`brew install --HEAD swrcfit`|
-|最新安定板へのアップグレード|`brew update; brew upgrade swrcfit`|
-|開発中のコードへのアップグレード|`brew uninstall swrcfit; brew install --HEAD swrcfit`|
+|インストール  |`brew install swrcfit`|
+|アップグレード|`brew update; brew upgrade swrcfit`|
 
 [[Gluplot でグラフを描く|drawing graph with gnuplot]]ためには、環境変数 GNUTERM を x11, qt, aqua の中から選んで設定する必要がある。たとえば、 `GNUTERM=qt` のように設定する。
 
