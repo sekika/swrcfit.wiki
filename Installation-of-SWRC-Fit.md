@@ -26,10 +26,8 @@ Select your installation from the following.
 
 |Installation |Command to run in terminal|
 |-------------|--------------------------|
-|Latest stable release |`brew install swrcfit`|
-|Developing version |`brew install --HEAD swrcfit`|
-|Upgrade to latest stable release|`brew update; brew upgrade swrcfit`|
-|Upgrade to latest developing version|`brew uninstall swrcfit; brew install --HEAD swrcfit`|
+|Install      |`brew install swrcfit`|
+|Upgrade      |`brew update; brew upgrade swrcfit`|
 
 For [[drawing graph with gnuplot]], you must set the environment variable GNUTERM. You can choose from x11, qt and aqua. Set `GNUTERM=qt` for example.
 
