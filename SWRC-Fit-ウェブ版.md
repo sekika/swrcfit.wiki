@@ -47,6 +47,8 @@ R<sup>2</sup> values and fitting curves. The description of the soil
 sample and the original data is also displayed in the results screen
 so that the users can print out and store all the necessary information.
 
+The image files of the graphs are stored in the server until it will be overwritten by other figures at the next run. If you want to erase your own data from the server, please run the fitting of sample data after you finish your calculation.
+
 [Offline version of SWRC Fit](http://swrcfit.sourceforge.net/) allows
 users to set fitting conditions more flexibly than the web version.
 For example, users can set &theta;<sub>s</sub> as a constant value.
