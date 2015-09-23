@@ -4,7 +4,7 @@
 * Change version parameter in swrcfit
 * Change version in README.md
 * Write updated feature in README.md and README.ja.md.
-* `git add ChangeLog swrcfit README.md; git commit -m "Release"; git push origin master`
+* `git add ChangeLog swrcfit README.md README.ja.md; git commit -m "Release"; git push origin master`
 * Check files and permission with `git ls-tree HEAD`. configure, Install.sh and swrcfit = 100755, others = 100644.
 * `git ls-tree HEAD | wc` => 12
 * Check what was commited from [last release](https://github.com/sekika/swrcfit/releases).
