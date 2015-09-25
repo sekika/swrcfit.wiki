@@ -14,8 +14,13 @@ wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
 
 ダウンロードしたディレクトリで `swrcfit swrc.txt` とすることで、インストールが成功したかどうかをチェック出来る。
 
-[[グラフを描く|drawing graph with gnuplot]]ためには、
-[Cygwin/X をインストール](http://x.cygwin.com/docs/ug/setup.html)して、 `startx` あるいは `startxwin` を実行する必要がある。
+```
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+```
+
+というメッセージが表示されるのは、グラフを表示できる環境にないということであり、グラフを表示する必要がないのであれば、気にしないで構わない。この状態ではグラフが表示されないが、[[グラフを描く|drawing graph with gnuplot]]ためには、
+[Cygwin/X をインストール](http://x.cygwin.com/docs/ug/setup.html)して、 `startx` あるいは `startxwin` を実行する。
 
 ### Mac OS X
 1. [Homebrew](http://brew.sh/index_ja.html) をインストールする。[Homebrew をインストールするための条件](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#requirements)を確認しておくこと。
