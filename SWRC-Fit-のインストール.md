@@ -1,9 +1,13 @@
 [SWRC Fit](http://swrcfit.sourceforge.net/jp/) バージョン 2.0 以降のインストール方法です。
 バージョン 1.3 以前のインストール方法は、[[古いユーザーマニュアル|user's manual]]を参照して下さい。
 
-## OS ごとのインストール方法
+OS を選んでください。
 
-### Windows
+- [Windiws](#windows)
+- [Mac OS X](#mac-os-x)
+- [Linux](#linux)
+
+## Windows
 1. [Cygwin](https://www.cygwin.com/) をインスールする。
 2. Cygwin をインストール中に、[パッケージ選択](http://so-zou.jp/software/tech/tool/compatibility-layer/cygwin/introduction/install.htm#package-selection) の画面で、 `octave` と `octave-optim`、 `gnuplot`、 `make` そして `wget` をインストールする。
 3. Cygwin を起動する。[端末エミュレータ](http://ja.wikipedia.org/wiki/%E7%AB%AF%E6%9C%AB%E3%82%A8%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF)の [mintty](https://code.google.com/p/mintty/) が立ち上がる。この端末で、これからのインストール作業及び SWRC Fit の実行をする。
@@ -22,7 +26,7 @@ octave: disabling GUI features
 というメッセージが表示されるのは、グラフを表示できる環境にないということであり、グラフを表示する必要がないのであれば、気にしないで構わない。この状態ではグラフが表示されないが、[[グラフを描く|drawing graph with gnuplot]]ためには、
 [Cygwin/X をインストール](http://x.cygwin.com/docs/ug/setup.html)して、 `startx` あるいは `startxwin` を実行する。
 
-### Mac OS X
+## Mac OS X
 1. [Homebrew をインストールするための条件](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#requirements)を確認して、[Xcode](https://itunes.apple.com/jp/app/xcode/id497799835)をインストールする。
 2. [Homebrew](http://brew.sh/index_ja.html) をインストールする。
 3. [ターミナル](https://en.wikipedia.org/wiki/Terminal_(OS_X))で `java -version` を実行して、Java がインストールされているかどうかを確認する。`java: command not found` というメッセージが表示されたら、[Java の最新バージョンをダウンロード](https://www.java.com/download/)してインストールする。
@@ -32,7 +36,7 @@ octave: disabling GUI features
 
 [[Gluplot でグラフを描く|drawing graph with gnuplot]]ためには、環境変数 GNUTERM を x11, qt, aqua の中から選んで設定する必要がある。たとえば、 `GNUTERM=qt` のように設定する。
 
-### Linux
+## Linux
 使用している[パッケージ管理システム](http://ja.wikipedia.org/wiki/%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)で、octave, octave-forge または octave-optim と gnuplot をインストールする。
 
 |ディストリビューション |インストール方法|
