@@ -20,7 +20,7 @@ For [[drawing graph with gnuplot]], you have to
 
 ### Mac OS X
 1. Install [Homebrew](http://brew.sh/). Read [requirement for homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#requirements).
-2. Check if Java is installed by `java -version`. If you get the message `java: command not found`, download latest version of Java from `https://www.java.com/download/` and install it, because Octave requires Java.
+2. Check if Java is installed by `java -version`. If you get the message `java: command not found`, download latest version of Java from https://www.java.com/download/ and install it, because Octave requires Java.
 3. Run this command in terminal: `brew tap homebrew/science`
 
 Select your installation from the following.
