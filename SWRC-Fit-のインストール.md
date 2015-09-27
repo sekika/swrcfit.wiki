@@ -24,14 +24,11 @@ octave: disabling GUI features
 
 ### Mac OS X
 1. [Homebrew](http://brew.sh/index_ja.html) をインストールする。[Homebrew をインストールするための条件](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#requirements)を確認しておくこと。
-2. ターミナルで次のコマンドを実行する。 `brew tap homebrew/science`
+2. [ターミナル](https://en.wikipedia.org/wiki/Terminal_(OS_X))で次のコマンドを実行して、Java がインストールされているかどうかを確認する。 `java -version``java: command not found` というメッセージが表示されたら、[Java の最新バージョンをダウンロード](https://www.java.com/download/)してインストールする。
+3. ターミナルで次のコマンドを実行する。 `brew tap homebrew/science`
+4. `brew install swrcfit` を実行する。
 
-次の表から、インストールの方法を選んでターミナルでコマンドを実行する。
-
-|インストール |コマンド|
-|-------------|--------------------------|
-|インストール  |`brew install swrcfit`|
-|アップグレード|`brew update; brew upgrade swrcfit`|
+最新のバージョンへのアップグレードは、`brew update; brew upgrade` を実行する。
 
 [[Gluplot でグラフを描く|drawing graph with gnuplot]]ためには、環境変数 GNUTERM を x11, qt, aqua の中から選んで設定する必要がある。たとえば、 `GNUTERM=qt` のように設定する。
 
