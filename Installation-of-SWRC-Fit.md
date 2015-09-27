@@ -2,6 +2,10 @@ This is installation instruction for [SWRC Fit](http://swrcfit.sourceforge.net/)
 
 ## Installation for each OS
 
+- [Windiws](#Windows)
+- [Mac OS X](#Mac OS X)
+- [Linux](#Linux)
+
 ### Windows
 1. Install [cygwin](https://www.cygwin.com/)
 2. While installing cygwin, [choose cygwin packages](https://cygwin.com/cygwin-ug-net/setup-net.html#setup-packages) of `octave`, `octave-optim`, `gnuplot`, `make` and `wget`.
