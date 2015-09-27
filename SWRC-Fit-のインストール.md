@@ -26,7 +26,7 @@ octave: disabling GUI features
 1. [Homebrew をインストールするための条件](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#requirements)を確認して、[Xcode](https://itunes.apple.com/jp/app/xcode/id497799835)をインストールする。
 2. [Homebrew](http://brew.sh/index_ja.html) をインストールする。
 3. [ターミナル](https://en.wikipedia.org/wiki/Terminal_(OS_X))で `java -version` を実行して、Java がインストールされているかどうかを確認する。`java: command not found` というメッセージが表示されたら、[Java の最新バージョンをダウンロード](https://www.java.com/download/)してインストールする。
-4. ターミナルで次のコマンドを実行する。 `brew tap homebrew/science; brew install swrcfit`
+4. ターミナルで `brew tap homebrew/science; brew install swrcfit` を実行する。
 
 最新のバージョンへのアップグレードは、`brew update; brew upgrade` を実行する。
 
