@@ -36,6 +36,7 @@ brew uninstall swrcfit; wget http://seki.webmasters.gr.jp/swrc/install.txt; sh i
 * brew uninstall swrcfit; brew install swrcfit: Change sha256
 * [doi tag](https://github.com/Homebrew/homebrew-science/issues/781) ready?
 * brew install swrcfit
+* Update [[User's manual]]
 * [Send pull request](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md#how-to-open-a-homebrew-pull-request-and-get-it-merged) of swrcfit.rb to homebrew/science ([History](https://github.com/Homebrew/homebrew-science/commits/master/swrcfit.rb))
 * [Check pull request](https://github.com/Homebrew/homebrew-science/pulls)
 * Announce at Swrcfit-release ML
