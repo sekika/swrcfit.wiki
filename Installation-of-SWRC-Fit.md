@@ -2,9 +2,9 @@ This is installation instruction for [SWRC Fit](http://swrcfit.sourceforge.net/)
 
 ## Installation for each OS
 
-- [Windiws](#Windows)
-- [Mac OS X](#Mac OS X)
-- [Linux](#Linux)
+- [Windiws](#windows)
+- [Mac OS X](#mac-os-x)
+- [Linux](#linux)
 
 ### Windows
 1. Install [cygwin](https://www.cygwin.com/)
