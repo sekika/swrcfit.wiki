@@ -1,12 +1,12 @@
 This is installation instruction for [SWRC Fit](http://swrcfit.sourceforge.net/) version 2.0 and higher. For version 1.3 and before, refer to older [[user's manual]].
 
-## Installation for each OS
+Choose your OS.
 
 - [Windiws](#windows)
 - [Mac OS X](#mac-os-x)
 - [Linux](#linux)
 
-### Windows
+## Windows
 1. Install [cygwin](https://www.cygwin.com/)
 2. While installing cygwin, [choose cygwin packages](https://cygwin.com/cygwin-ug-net/setup-net.html#setup-packages) of `octave`, `octave-optim`, `gnuplot`, `make` and `wget`.
 3. Run cygwin. [Terminal emulator](http://en.wikipedia.org/wiki/Terminal_emulator) of [mintty](https://code.google.com/p/mintty/) starts. This is where you proceed rest of the installation and running process.
@@ -22,7 +22,7 @@ For [[drawing graph with gnuplot]], you have to
 [set up Cygwin/X](http://x.cygwin.com/docs/ug/setup.html) and run `startx` or
 `startxwin`.
 
-### Mac OS X
+## Mac OS X
 1. Read [requirement for homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#requirements) and install [Xcode](https://itunes.apple.com/us/app/xcode/id497799835).
 2. Install [Homebrew](http://brew.sh/).
 3. Check if Java is installed on your system by running this command in [terminal](https://en.wikipedia.org/wiki/Terminal_(OS_X)): `java -version`. If you get the message `java: command not found`, [download the latest version of Java](https://www.java.com/download/) and install it, because Octave requires Java.
@@ -32,7 +32,7 @@ After installation of swrcfit with homebrew, you can always upgrade to the lates
 
 For [[drawing graph with gnuplot]], you must set the environment variable GNUTERM. You can choose from x11, qt and aqua. Set `GNUTERM=qt` for example.
 
-### Linux
+## Linux
 Install octave, octave-forge or octave-optim and gnuplot with
 [package manager](http://en.wikipedia.org/wiki/Package_management_system)
 that you are using.
