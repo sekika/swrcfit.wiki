@@ -19,9 +19,10 @@ For [[drawing graph with gnuplot]], you have to
 `startxwin`.
 
 ### Mac OS X
-1. Install [Homebrew](http://brew.sh/). Read [requirement for homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#requirements).
-2. Check if Java is installed on your system by running this command in [terminal](https://en.wikipedia.org/wiki/Terminal_(OS_X)): `java -version`. If you get the message `java: command not found`, [download the latest version of Java](https://www.java.com/download/) and install it, because Octave requires Java.
-3. Run this command in terminal: `brew tap homebrew/science; brew install swrcfit`
+1. Read [requirement for homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#requirements).
+2. Install [Homebrew](http://brew.sh/).
+3. Check if Java is installed on your system by running this command in [terminal](https://en.wikipedia.org/wiki/Terminal_(OS_X)): `java -version`. If you get the message `java: command not found`, [download the latest version of Java](https://www.java.com/download/) and install it, because Octave requires Java.
+4. Run this command in terminal: `brew tap homebrew/science; brew install swrcfit`
 
 After installation of swrcfit with homebrew, you can always upgrade to the latest version by `brew update; brew upgrade`.
 
