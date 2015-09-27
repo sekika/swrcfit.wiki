@@ -34,10 +34,12 @@ brew uninstall swrcfit; wget http://seki.webmasters.gr.jp/swrc/install.txt; sh i
  * On jack, `ssh -t sf create` and make
 * brew edit swrcfit: Change URL
 * rewrite for installing manual
+```
   def install
     system "./configure", "--prefix=#{prefix}"
     system "make", "install"
   end
+```
 * brew uninstall swrcfit; brew install swrcfit: Change sha256
 * [doi tag](https://github.com/Homebrew/homebrew-science/issues/781) ready?
 * brew install swrcfit
