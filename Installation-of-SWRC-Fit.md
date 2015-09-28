@@ -5,7 +5,7 @@ Choose your OS.
 - [Windiws](#windows)
 - [Mac OS X](#mac-os-x)
 - [Linux](#linux)
-- [Other POSIX sytems](#other-posix-systems)
+- [POSIX sytems](#posix-systems)
 
 ## Windows
 1. Install [cygwin](https://www.cygwin.com/)
@@ -59,7 +59,7 @@ unpack the archive, and in the archive run
 
 Check if swrcfit is properly installed by `swrcfit swrc.txt` in the directory of the downloaded archive.
 
-## Other POSIX systems
+## POSIX systems
 - Install [gnuplot](http://www.gnuplot.info/) and [octave](https://www.gnu.org/software/octave/).
 - Invoke octave and run `pkg install -forge struct optim`.
 - Download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases),
