@@ -8,7 +8,15 @@ Choose your OS.
 
 ## Windows
 1. Install [cygwin](https://www.cygwin.com/)
-2. While installing cygwin, [choose cygwin packages](https://cygwin.com/cygwin-ug-net/setup-net.html#setup-packages) of `octave`, `octave-optim`, `gnuplot`, `make` and `wget`.
+2. While installing cygwin, [choose cygwin packages](https://cygwin.com/cygwin-ug-net/setup-net.html#setup-packages) in this table.
+
+  |Category|Package|
+  |--------|-------|
+  |Devel   |make   |
+  |Graphics|gnuplot, epstool, transfig, pstoedit|
+  |Devel   |make   |
+  |Math    |octave, octave-optim|
+  |Web     |wget   |
 3. Run cygwin. [Terminal emulator](http://en.wikipedia.org/wiki/Terminal_emulator) of [mintty](https://code.google.com/p/mintty/) starts. This is where you proceed rest of the installation and running process.
 4. In the terminal, download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases) by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz (downloaded file)`, `cd (directory of the unpacked package)`, and `./configure; make install`. You can run this entire 4th step by
 ```
