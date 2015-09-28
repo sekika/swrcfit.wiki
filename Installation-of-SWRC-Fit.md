@@ -5,7 +5,7 @@ Choose your OS.
 - [Windiws](#windows)
 - [Mac OS X](#mac-os-x)
 - [Linux](#linux)
-- [POSIX sytems](#posix-systems)
+- [POSIX systems](#posix-systems)
 
 ## Windows
 1. Install [cygwin](https://www.cygwin.com/)
