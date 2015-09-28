@@ -1,4 +1,5 @@
 ## How to release
+* [Check bug](https://github.com/sekika/swrcfit/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 * `git pull`
 * Write ChangeLog
 * Change version parameter in swrcfit
