@@ -6,6 +6,7 @@ OS を選んでください。
 - [Windiws](#windows)
 - [Mac OS X](#mac-os-x)
 - [Linux](#linux)
+- [その他の POSIX システム](#その他の-POSIX-システム)
 
 ## Windows
 1. [Cygwin](https://www.cygwin.com/) をインスールする。
@@ -53,6 +54,16 @@ octave: disabling GUI features
 |Gentoo       | emerge --sync; emerge gnuplot; emerge octave; emerge octave-forge|
 
 [swrcfit の最新バージョン](https://github.com/sekika/swrcfit/releases)をダウンロードし、アーカイブを展開して、次のコマンドを実行する。
+```
+./configure; sudo make install
+```
+
+SWRC Fit がインストールされたことを確認するためには、 `swrcfit swrc.txt` と実行する。
+
+## その他の POSIX システム
+- [gnuplot](http://www.gnuplot.info/)と[octave](https://www.gnu.org/software/octave/)をインストールする。
+- Octave を起動して `pkg install -forge struct optim` を実行する。
+- [swrcfit の最新バージョン](https://github.com/sekika/swrcfit/releases)をダウンロードし、アーカイブを展開して、次のコマンドを実行する。
 ```
 ./configure; sudo make install
 ```
