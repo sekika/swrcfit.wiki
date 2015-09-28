@@ -6,7 +6,7 @@ OS を選んでください。
 - [Windiws](#windows)
 - [Mac OS X](#mac-os-x)
 - [Linux](#linux)
-- [その他の POSIX システム](#その他の-POSIX-システム)
+- [その他の POSIX システム](#その他の-posix-システム)
 
 ## Windows
 1. [Cygwin](https://www.cygwin.com/) をインスールする。
