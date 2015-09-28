@@ -13,7 +13,7 @@ Choose your OS.
   |Category|Package|
   |--------|-------|
   |Devel   |make   |
-  |Graphics|gnuplot, epstool, transfig, pstoedit|
+  |Graphics|epstool, gnuplot, pstoedit, transfig|
   |Math    |octave, octave-optim|
   |Web     |wget   |
 3. Run cygwin. [Terminal emulator](http://en.wikipedia.org/wiki/Terminal_emulator) of [mintty](https://code.google.com/p/mintty/) starts. This is where you proceed rest of the installation and running process.
