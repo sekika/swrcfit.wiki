@@ -1,4 +1,4 @@
-The feature of [SWRC Fit](https://github.com/sekika/swrcfit/) to draw graph with gnuplot is available from version 2.0. It is now beta release and can be obtained from https://github.com/sekika/swrcfit/releases. It requires that octave is installed in your system so that gnuplot can be properly used.
+The feature of [SWRC Fit](https://github.com/sekika/swrcfit/) to draw graph with gnuplot is available from version 2.0. It requires that octave is installed in your system so that gnuplot can be properly used.
 
 ## Cheking if gnuplot is properly installed
 In your Octave shell, type
