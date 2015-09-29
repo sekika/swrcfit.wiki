@@ -47,7 +47,7 @@ that you are using.
 
 |Distribution |Install|
 |-------------|-------|
-|Debian, Ubuntu and other Debian-based ditributions| apt-get install octave-optim epstool transfig|
+|Debian, Ubuntu and other Debian-based ditributions| sudo apt-get install octave-optim epstool transfig|
 |Fedora       | sudo dnf install octave-forge gnuplot|
 |Gentoo       | emerge --sync; emerge gnuplot; emerge octave; emerge octave-forge|
 
