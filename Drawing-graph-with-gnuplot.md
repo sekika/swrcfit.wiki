@@ -16,7 +16,7 @@ For example, when you install octave on Mac with homebrew, environmental variabl
 
 If you cannot directly view the gnuplot figure on the screen, you might be able to create figure files.
 
-I am not verifying all the possible environment. If you have information on installing octave to use gnuplot, please add information directly here.
+If you have trouble showing graphs with your OS, you might be able to use a [virtualization](https://en.wikipedia.org/wiki/Hardware_virtualization) software such as [VirtualBox](https://www.virtualbox.org/) and [VMware](http://www.vmware.com/) products and install a virtual machine of one of Linux distributions, and then install swrcfit on the virtual machine.
 
 ## Figure options
 Figure options can be written in the setting file. In this section, parameters for plot is shown with default setting.
