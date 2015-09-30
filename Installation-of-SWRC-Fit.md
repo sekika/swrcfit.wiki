@@ -48,7 +48,6 @@ that you are using.
 |-------------|-------|
 |[Debian](https://www.debian.org/), [Ubuntu](http://www.ubuntu.com/), [Mint](http://linuxmint.com/)| sudo apt-get install octave-optim epstool transfig|
 |[Fedora](https://getfedora.org/)  | sudo dnf install octave-optim|
-|[Gentoo](https://www.gentoo.org/) | emerge --sync; emerge gnuplot; emerge octave; emerge octave-forge|
 
 Download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases),
 unpack the archive, and in the directory of the downloaded archive, run
