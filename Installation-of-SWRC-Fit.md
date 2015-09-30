@@ -19,9 +19,7 @@ Choose your OS.
   |Web     |wget   |
 3. Run cygwin. [Terminal emulator](http://en.wikipedia.org/wiki/Terminal_emulator) of [mintty](https://code.google.com/p/mintty/) starts. This is where you proceed rest of the installation and running process.
 4. In the terminal, download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases) by `wget (URL of the latest source code of tar.gz)`. Then `tar xfvz (downloaded file)`, `cd (directory of the unpacked package)`, and `./configure; make install`. You can run this entire 4th step by
-```
-wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt
-```
+ - `wget http://seki.webmasters.gr.jp/swrc/install.txt; sh install.txt`
 
 Check if swrcfit is properly installed with `swrcfit swrc.txt` in the
 directory of the downloaded archive.
@@ -34,7 +32,8 @@ For [[drawing graph with gnuplot]], you have to
 1. Read [requirement for homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Installation.md#requirements) and install [Xcode](https://itunes.apple.com/us/app/xcode/id497799835).
 2. Install [Homebrew](http://brew.sh/).
 3. Check if Java is installed on your system by running this command in [terminal](https://en.wikipedia.org/wiki/Terminal_(OS_X)): `java -version`. If you get the message `java: command not found`, [download the latest version of Java](https://www.java.com/download/) and install it, because Octave requires Java.
-4. Run this command in terminal: `brew tap homebrew/science; brew install swrcfit`
+4. Run this command in terminal:
+ -  `brew tap homebrew/science; brew install swrcfit`
 
 After installation of swrcfit with homebrew, you can always upgrade to the latest version by `brew update; brew upgrade`.
 
@@ -64,8 +63,6 @@ Check if swrcfit is properly installed by `swrcfit swrc.txt` in the directory of
 - Invoke octave and run `pkg install -forge struct optim`.
 - Download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases),
 unpack the archive, and in the archive run
-```
-./configure; sudo make install
-```
+ - `./configure; sudo make install`
 
 Check if swrcfit is properly installed by `swrcfit swrc.txt` in the directory of the downloaded archive.
