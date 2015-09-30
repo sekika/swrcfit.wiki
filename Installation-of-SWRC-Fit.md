@@ -51,7 +51,7 @@ that you are using.
 |Gentoo       | emerge --sync; emerge gnuplot; emerge octave; emerge octave-forge|
 
 Download the [latest release of swrcfit](https://github.com/sekika/swrcfit/releases),
-unpack the archive, and in the archive run
+unpack the archive, and in the directory of the downloaded archive, run
 ```
 ./configure; sudo make install
 ```
