@@ -50,7 +50,7 @@ octave: disabling GUI features
 |ディストリビューション |インストール方法|
 |-------------|-------|
 |Debian, Ubuntu その他 Debian から派生したもの| sudo aptitude install octave-optim epstool transfig|
-|Fedora       | sudo dnf install octave-forge gnuplot|
+|Fedora       | sudo dnf install octave-optim|
 |Gentoo       | emerge --sync; emerge gnuplot; emerge octave; emerge octave-forge|
 
 [swrcfit の最新バージョン](https://github.com/sekika/swrcfit/releases)をダウンロードし、アーカイブを展開して、次のコマンドを実行する。
