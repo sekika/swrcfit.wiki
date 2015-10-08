@@ -2,7 +2,7 @@ This is installation instruction for [SWRC Fit](http://swrcfit.sourceforge.net/)
 
 Choose your OS.
 
-- [Windiws](#windows)
+- [Windows](#windows)
 - [Mac OS X](#mac-os-x)
 - [Linux](#linux)
 - [POSIX systems](#posix-systems)
