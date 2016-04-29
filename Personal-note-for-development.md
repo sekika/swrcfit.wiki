@@ -45,7 +45,7 @@ brew uninstall swrcfit; wget http://seki.webmasters.gr.jp/swrc/install.txt; sh i
 * [doi tag](https://github.com/Homebrew/homebrew-science/issues/781) ready?
 * brew install swrcfit
 * Update [[User's manual]]
-* [Send pull request](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md#how-to-open-a-homebrew-pull-request-and-get-it-merged) of swrcfit.rb to homebrew/science ([History](https://github.com/Homebrew/homebrew-science/commits?author=sekika))
+* [Send pull request](https://github.com/Homebrew/brew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md) of swrcfit.rb to homebrew/science ([History](https://github.com/Homebrew/homebrew-science/commits?author=sekika))
 * [Check pull request](https://github.com/Homebrew/homebrew-science/pulls)
 * Announce at Swrcfit-release ML
 
