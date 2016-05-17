@@ -35,6 +35,12 @@ For [[drawing graph with gnuplot]], you have to
 4. Run this command in terminal:
  -  `brew tap homebrew/science; brew install swrcfit`
 
+When running swrcfit, if you get error message as "warning: 'leasqr' undefined near line ... column ..", please run the following command from Terminal.
+
+```
+octave -q --eval "pkg install -forge struct optim"
+```
+
 After installation of swrcfit with homebrew, you can always upgrade to the latest version by `brew update; brew upgrade`.
 
 For [[drawing graph with gnuplot]], you must set the environment variable GNUTERM. You can choose from x11, qt and aqua. Set `GNUTERM=qt` for example.
