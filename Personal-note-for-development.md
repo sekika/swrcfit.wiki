@@ -15,7 +15,7 @@ rm `octave -q --eval path | grep / | head -n 1`/*dfdp*.m; swrcfit /usr/local/sha
  => confirm output of `error: 'dfdp' undefined`
 * `brew uninstall swrcfit; brew install --HEAD swrcfit`
 * `swrcfit -v`
-* `swrcfit /usr/local/share/swrcfit/example/swrc.txt`
+* `swrcfit swrc.txt`
 * Copy [ChangeLog](https://github.com/sekika/swrcfit/blob/master/ChangeLog) and [draft a new release](https://github.com/sekika/swrcfit/releases)
 * Log in to web interface. `make swrcfit-rm` => confirm output of `error: 'dfdp' undefined`
 * `make swrcfit-new`
