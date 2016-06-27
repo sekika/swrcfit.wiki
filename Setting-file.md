@@ -129,6 +129,18 @@ When simple=1 is set, the output is only numbers, without showing
 variable names. It is therefore easy to call swrcfit from other program
 and get the result to parameters.
 
+Some options for output mode were added in version 3.0.
+
+```
+data=0; # Show original input data (0=no, 1=yes)
+K=0; # Show numbers of parameters (0=no, 1=yes)
+r2=1; # Show R^2 (coefficient of determination) (0=no, 1=yes)
+rmse=0; # Show RMSE (root mean square error) (0=no, 1=yes)
+ns=0; # Show sample size (0=no, 1=yes)
+aic=0; # Show AIC (Akaike information criterion) (0=no, 1=yes)
+bic=0; # Show BIC (Bayesian information criterion) (0=no, 1=yes)
+```
+
 ```
 # Figure options (from version 2.0)
 ```
