@@ -44,11 +44,13 @@ It can be changed by parameter setting. See [[Setting-file]] for detail.
    Hydrol. Paper 3. Colorado State Univ., Fort Collins, CO, USA, 1964.
 2. Durner, W.: Hydraulic conductivity estimation for soils with
    heterogeneous pore structure. Water Resour. Res., 30(2): 211--223, 1994.
-3. Kosugi, K.: Lognormal distribution model for unsaturated soil hydraulic
+3. Fredlund, D.G. and Xing, A.: Equations for the soil-water characteristic curve.
+   Can. Geotech. J. 31: 521-532.
+4. Kosugi, K.: Lognormal distribution model for unsaturated soil hydraulic
    properties. Water Resour. Res. 32(9), 2697--2703, 1996.
-4. Seki, K. (2007) SWRC fit - a nonlinear fitting program with a water
+5. Seki, K. (2007) SWRC fit - a nonlinear fitting program with a water
    retention curve for soils having unimodal and bimodal pore structure.
    Hydrol. Earth Syst. Sci. Discuss., 4: 407-437.
-5. van Genuchten, M.T.: A closed-form equation for predicting the hydraulic
+6. van Genuchten, M.T.: A closed-form equation for predicting the hydraulic
    conductivity of unsaturated soils. Soil Sci. Soc. Am.  J. 44, 892--898,
    1980.
