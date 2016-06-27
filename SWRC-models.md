@@ -22,11 +22,13 @@ parameters to be optimized with swrcfit.
 FX model is supported from version 3.0. Correction function of the FX model, C(h), is by default 1.
 It can be changed by parameter setting. See [[Setting-file]] for detail.
 
-## Unimodal models (BC, VG and LN)
+## Unimodal models (BC, VG, LN and FX)
 
 * Soil sample: Grenoble, France (UNSODA 4440)
 * Texture: Sand
 * Source: Haverkamp and Parlange, 1986
+
+(Figure not updated for FX model yet)
 
 ![Figure](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/unsoda4440.png)
 
