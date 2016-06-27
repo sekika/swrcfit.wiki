@@ -19,6 +19,9 @@ cumulative normal distribution function. Please note that Q(x) is
 different from error function. Other parameters are soil hydraulic
 parameters to be optimized with swrcfit.
 
+FX model is supported from version 3.0. Correction function of the FX model, C(h), is by default 1.
+It can be changed by parameter setting. See user's manual for detail.
+
 ## Unimodal models (BC, VG and LN)
 
 * Soil sample: Grenoble, France (UNSODA 4440)
