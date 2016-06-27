@@ -29,11 +29,19 @@ mode = 1; # Unimodal model
 # mode = 3; # Unimodal and bimodal model
 ```
 These lines are for setting of the mode of calculation.
-When mode=1 (default), fitting of unimodal (BC, VG, and LN) models
+When mode=1 (default), fitting of unimodal (BC, VG, LN, FX) models
 are conducted. When mode=2, fitting of bimodal (DB and BL) models
 are conducted, and when mode=3, both unimodal and bimodal models
 are conducted. Therefore, if you write a setting file of
 `mode = 2;`, bimodal models are used for fitting.
+
+From version 3, individual model can be selected by the options of
+
+```
+bc=1; vg=1; ln=1; fx=1; # Unimodal models (0=no, 1=yes)
+db=1; bl=1; # Bimodal models (0=no, 1=yes)
+```
+
 
 Please note that when ";" is not written at the end, the equation
 is shown when you run the program. The ";" suppresses the output.
@@ -88,6 +96,23 @@ distributed `setting.txt` file, remove # at the third line).
 For setting &theta;<sub>r</sub> = 0.05 as a constant value, write
 `qrin=0.05;` in the setting file. To disable the restriction of
 &theta;<sub>r</sub> >= 0, write `pqr=0;` in setting file.
+
+Following lines controls the correction function (CF) of FX model from version 3.0.
+
+```
+# Correction function (CF) of FX model (from Version 3.0)
+fxc=0; # fxc=1; use CF, fxc=0; no CF (CF=1)
+psir=30000; # psi_r of CF
+psimax=10000000; # psi_max of CF
+```
+
+By default, fxc=0, meaning that CF=1. By setting fxc=1, correction function is set
+according to Fredlund and Xing (1994);
+
+C(psi) = -[ln(1+psi/psir)] / [ln[1+(psimax/psir)] + 1
+
+where psi is the suction head (h) in this program, parameters psir and psimax can
+be changed as you like, where psimax is 10^6 kPa in Fredlund and Xing.
 
 ```
 adv=0; # adv=1; advanced output; adv=0; normal output;
