@@ -47,7 +47,7 @@ It can be changed by parameter setting. See [[Setting-file]] for detail.
 2. Durner, W.: Hydraulic conductivity estimation for soils with
    heterogeneous pore structure. Water Resour. Res., 30(2): 211--223, 1994.
 3. Fredlund, D.G. and Xing, A.: Equations for the soil-water characteristic curve.
-   Can. Geotech. J. 31: 521-532.
+   Can. Geotech. J. 31: 521-532, 1994
 4. Kosugi, K.: Lognormal distribution model for unsaturated soil hydraulic
    properties. Water Resour. Res. 32(9), 2697--2703, 1996.
 5. Seki, K. (2007) SWRC fit - a nonlinear fitting program with a water
