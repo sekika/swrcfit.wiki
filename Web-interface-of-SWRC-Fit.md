@@ -32,23 +32,28 @@ in the UNSODA database (Nemes et al., 2001).
 
 In other textboxes, the description of the soil sample, soil
 texture, and name can be written. The description written here appears
-in the results screen. The calculation options of &theta;<sub>r</sub> = 0
-can be set by checking appropriate boxes. By default, only unimodal (BC,
-VG and LN) models are used, and when the users select the "Bimodal models"
-checkbox, bimodal (DB and BL) models will also be used. After that, the
+in the results screen. The model can be selected from the 6 models shown,
+where unimodal models are selected by default.
+The calculation options of &theta;<sub>r</sub> = 0
+can be set by checking appropriate boxes. After that, the
 calculation starts by pressing the "Calculate" button.
+In the Figure option, "Show only one model" is selected, which means
+that out of all the fitted models, only the best model with the minimum
+AIC (Akaike's Information Criterion) is shown in the figure.
+Remove the check if you want to show all the fitted curves.
 
 In the result screen, the result of the nonlinear fit is shown like this.
 
 ![Result screen](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig3.png)
 
- The models, equations, parameters, and R<sup>2</sup> values are
+ The models, equations, parameters, R<sup>2</sup>, and AIC values are
 shown in tabular form, and the fitting curves with measured data points
-are also shown in a graph. If the bimodal model is selected, the results
-of the bimodal models are shown separately. By looking at the results,
-the accuracy of the fit with different models can be compared in both
-R<sup>2</sup> values and fitting curves. The description of the soil
-sample and the original data is also displayed in the results screen
+are also shown in a graph. 
+The accuracy of the fit with different models can be compared in both
+R<sup>2</sup> AIC values.
+For comparing models with different numbers of parameters, AIC is a better
+indicator than R<sup>2</sup> for selecting the model.
+The description of the soil sample and the original data is also displayed in the results screen
 so that the users can print out and store all the necessary information.
 
 The image files of the graphs are stored in the server until it will be
