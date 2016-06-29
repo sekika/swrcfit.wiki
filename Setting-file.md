@@ -17,9 +17,18 @@ The file describes the default setting of the program; when setting
 file is not specified, these default setting is used.
 
 ```
-# Setting
+output_precision(5); # precision of the output
 ```
-The first line, "# Setting",  is a comment. It indicates that this
+This line sets the precision of the ouput, i.e., the numbers of
+[significant figures](http://en.wikipedia.org/wiki/Significant_figures)
+to display. Default value is 5. As it does not have "=" in expression,
+it can be specified only in the setting file. If you want to change
+this value, writing `.swrcfitrc` is recommended.
+
+```
+# Setting of swrcfit
+```
+This line, "# Setting",  is a comment. It indicates that this
 is a setting file. GNU Octave language ignores the rest of a line
 following a sharp sign ("#").
 
@@ -42,18 +51,8 @@ bc=1; vg=1; ln=1; fx=1; # Unimodal models (0=no, 1=yes)
 db=1; bl=1; # Bimodal models (0=no, 1=yes)
 ```
 
-
 Please note that when ";" is not written at the end, the equation
 is shown when you run the program. The ";" suppresses the output.
-
-```
-output_precision(5); # precision of the output
-```
-This line sets the precision of the ouput, i.e., the numbers of
-[significant figures](http://en.wikipedia.org/wiki/Significant_figures)
-to display. Default value is 5. As it does not have "=" in expression,
-it can be specified only in the setting file. If you want to change
-this value, writing `.swrcfitrc` is recommended.
 
 ```
 qsin = max(y); # initial value of qs
@@ -115,6 +114,7 @@ where psi is the suction head (h) in this program, parameters psir and psimax ca
 be changed as you like, where psimax is 10^6 kPa in Fredlund and Xing (1994).
 
 ```
+# Output format of the result
 adv=0; # adv=1; advanced output; adv=0; normal output;
 simple=0; # simple=1; simple output, simple=0; normal output
 ```
@@ -132,6 +132,7 @@ and get the result to parameters.
 Some options for output mode were added in version 3.0.
 
 ```
+# Added from version 3.0
 data=0; # Show original input data (0=no, 1=yes)
 K=0; # Show numbers of parameters (0=no, 1=yes)
 r2=1; # Show R^2 (coefficient of determination) (0=no, 1=yes)
