@@ -42,7 +42,7 @@ AIC (Akaike's Information Criterion) is shown in the figure.
 Remove the check if you want to show all the fitted curves.
 
 The calculation starts by pressing the "Calculate" button.
-Please wait for a few minutes until the result screen appears.
+Please wait for several seconds until the result screen appears.
 
 In the result screen, the result of the nonlinear fit is shown like this.
 
