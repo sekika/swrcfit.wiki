@@ -148,7 +148,7 @@ BIC ([Bayesian information criterion](https://en.wikipedia.org/wiki/Bayesian_inf
 or Schwarz criterion show criteria for selecting among the models.
 The model with the lowest AIC or BIC is preferred.
 To select a model from different models having different numbers of parameters,
-the goodness of fit, R^2 and RMSE, is not a good measure because they do not take
+the goodness of fit, such as R^2 or RMSE, is not a good measure because they do not take
 the numbers of parameter in account and overfitted model may be selected.
 Both BIC and AIC resolve this problem by introducing a penalty term for the number of
 parameters in the model; the penalty term is larger in BIC than in AIC.
