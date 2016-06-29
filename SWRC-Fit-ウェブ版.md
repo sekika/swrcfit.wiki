@@ -40,29 +40,23 @@ Microsoft Excel のような表計算ソフトのスプレッドシートから�
 
 ![Result screen](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig3.png)
 
- The models, equations, parameters, and R<sup>2</sup> values are
-shown in tabular form, and the fitting curves with measured data points
-are also shown in a graph. If the bimodal model is selected, the results
-of the bimodal models are shown separately. By looking at the results,
-the accuracy of the fit with different models can be compared in both
-R<sup>2</sup> values and fitting curves. The description of the soil
-sample and the original data is also displayed in the results screen
-so that the users can print out and store all the necessary information.
+モデル、式、パラメータ、R<sup>2</sup>とAICの値が一覧表として出力され、非線形回帰の曲線と測定点がグラフに表示される。
+モデルによる正確性の比較は決定係数 R<sup>2</sup> の値と AIC の値、そしてグラフを直接見ることによって確認できる。
+パラメータの数が異なるモデルを比較してモデルを選択する時には、決定係数よりもAICの方が良い。
+土壌試料に関する説明とオリジナルデータも出力されるので、この画面を印刷するかPDFファイルとして保存することで、
+必要な情報をすべてまとめて保存することができる。
 
-The image files of the graphs are stored in the server until it will be overwritten by other figures at the next run. If you want to erase your own data from the server, please run the fitting of sample data after you finish your calculation.
+グラフの画像ファイルは次の計算が実行されるまでの間サーバーに保存される。
+サーバーから画像ファイルを削除したいのであれば、計算が終了した後に、サンプルデータで計算を実行をすれば上書きされる。
 
-[Offline version of SWRC Fit](http://swrcfit.sourceforge.net/) allows
-users to set fitting conditions more flexibly than the web version.
-For example, users can set &theta;<sub>s</sub> as a constant value.
-It can also be used from other program so that automatic calculation
-of datasets is available. For such programming, the source code of this
-web interface may be of some help. Therefore, for those who might be
-interested, you can read
-[source code of the web interface](https://github.com/sekika/swrcfit-cgi).
+[SWRC Fit のオフラインバージョン](http://swrcfit.sourceforge.net/jp/) を使えば、
+ウェブバージョンよりも細かく計算の設定ができる。たとえば、&theta;<sub>s</sub>を固定することもできる。
+また、結果を他のプログラムから利用するような使い方もできる。
+その時には、[このウェブインターフェイスのソースコード](https://github.com/sekika/swrcfit-cgi)は参考になるかもしれない。
 
-## Citation of this work
+## 引用
 
-Please cite this paper when you publish your work using SWRC Fit.
+この SWRC Fit を使った研究成果を公表する時には、この論文を引用して下さい。
 
 * Seki, K. (2007) SWRC fit - a nonlinear fitting program with a water
   retention curve for soils having unimodal and bimodal pore structure.
@@ -70,10 +64,10 @@ Please cite this paper when you publish your work using SWRC Fit.
   [doi:10.5194/hessd-4-407-2007](http://dx.doi.org/10.5194/hessd-4-407-2007)
 
 [BibTeX](http://www.hydrol-earth-syst-sci-discuss.net/4/407/2007/hessd-4-407-2007.bib)
-and [EndNote](http://www.hydrol-earth-syst-sci-discuss.net/4/407/2007/hessd-4-407-2007.ris)
-files are also available.
+と [EndNote](http://www.hydrol-earth-syst-sci-discuss.net/4/407/2007/hessd-4-407-2007.ris)
+のファイルもあります。
 
-## Reference
+## 文献
 
 1. Nemes, A., M.G. Shaap, F.J. Leij, and J.H.M. Wosten: Description of
    the unsaturated soil hydraulic database UNSODA version 2.0. J. Hydrol.
