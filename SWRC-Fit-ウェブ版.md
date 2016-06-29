@@ -26,15 +26,17 @@ Microsoft Excel のような表計算ソフトのスプレッドシートから�
 
 入力データは、UNSODA データベース (Nemes et al., 2001) のサンプルデータから選ぶことができる。
 
-In other textboxes, the description of the soil sample, soil
-texture, and name can be written. The description written here appears
-in the results screen. The calculation options of &theta;<sub>r</sub> = 0
-can be set by checking appropriate boxes. By default, only unimodal (BC,
-VG and LN) models are used, and when the users select the "Bimodal models"
-checkbox, bimodal (DB and BL) models will also be used. After that, the
-calculation starts by pressing the "Calculate" button.
+「説明」からは、土壌試料の名前、土性、あなたの名前を入力することができる。入力した値は結果に表示される。
+モデルは表示されている6種類のモデルの中から選ぶことができる。
+4つのユニモーダルモデルが、あらかじめ選択されている。
+計算オプションから&theta;<sub>r</sub> = 0 を選ぶことで、そのようにパラメータを制限することができる。
+グラフオプションからは「最良のモデル１つを表示」が選ばれているため、回帰をしたモデルの中から最良のモデル、
+すなわちAIC(赤池情報量規準)が最小のモデルのみグラフが表示される。
+すべてのモデルを表示ししたい時には、このチェックを外す。
 
-In the result screen, the result of the nonlinear fit is shown like this.
+「計算する」ボタンを押すと、計算が開始される。結果画面が出るまで、しばらくお待ちください。
+
+結果の画面では、非線形回帰の結果がこのように表示される。
 
 ![Result screen](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig3.png)
 
