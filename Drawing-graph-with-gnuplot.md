@@ -33,7 +33,7 @@ When showfig=1 is set, figure is shown at your terminal. This is valid only when
 
 ```
 figure="swrc.png"; # Filename of the figure of unimodal models.
-figure2="bimodal.png"; # Filename of the figure of bimodal models.
+figure2="bimodal.png"; # Filename of the figure of bimodal models. (Not available from version 3.0)
 ```
 These are filenames of the output figure. Different name of unimodal and bimodel models can be specified. If same names are specified and both models are calculated, the latter overwrites the former. To supress the output to file, set `figure=""` and `figure2=""`. The format of the file is automatically selected from the extention of the filename. Octave can produce png, jpg, ps, eps, emf, pdf, svg, and several other file formats, as shown in [-ddevice option of print function](http://www.gnu.org/software/octave/doc/interpreter/Printing-and-Saving-Plots.html), but depending on your installation, some file formats might not be available.
 
@@ -55,8 +55,11 @@ showgrid=0; # showgrid=1; show grid, showgrid=0; otherwise.
 You can show grid on the figure.
 ```
 ax=0; # Type of x axis. ax=0; automatic, ax=1; normal, ax=2; log
+minx=0; maxx=0; # Range of X axis. Automatic for 0.
+miny=0; maxy=0; # Range of Y axis. Automatic for 0.
 ```
-It selects the type of x axis, whether it is normal axis or logarithm axis. With the deefault setting of ax=0, swrcfit automatically decides the type.
+
+It selects the type of x axis, whether it is normal axis or logarithm axis. With the default setting of ax=0, swrcfit automatically decides the type. It also decides the range of axes.
 
 From here, setting of the text in the figure are shown.
 ```
@@ -67,13 +70,15 @@ It specifies the font size of all the text in the figure.
 showlabel=0; # showlabel=1; show label. showlabel=0; otherwise.
 xlab="Suction"; # X label
 ylab="Volumetric water content"; # Y label
+showlegend=1; # showlegend=1; show legend. showlegend=0; otherwise.
 ```
-These variables controls the output of labels at x and y axes. Labels are now shown by default.
+These variables controls the output of labels at x and y axes and legend. Labels are now shown by default.
 ```
 Mlab="Measured"; # legend for measured data
 BClab="Brooks and Corey (1964)"; # legend for BC model
 VGlab="van Genuchten (1980)"; # legend for VG model
 LNlab="Kosugi (1996)"; # legend for LN model
+FXlab="Fredlund and Xing (1994)"; # legend for FX model
 DBlab="Durner (1994)"; # legend for DB model
 BLlab="Seki (2007)"; # legend for BL model
 ```
@@ -82,8 +87,6 @@ These are for the text of the legend.
 Mpl="bo"; # Format arguments for measured plot.
 msize=5; # Marker size for measured plot
 mcol="b"; # Marker face color for measured plot
-BCpl="k-"; VGpl="r-"; LNpl="b-"; # Format arguments for BC, VG, LN models
-DBpl="r-"; BLpl="b-"; # Format arguments for DB, BL models
 ```
 These are setting of [format arguments](https://www.gnu.org/software/octave/doc/interpreter/Two_002dDimensional-Plots.html).
 
@@ -91,3 +94,17 @@ These are setting of [format arguments](https://www.gnu.org/software/octave/doc/
 linewidth=1.5; # Line width of fitting curves
 ```
 It specifies the line width of fitting curves.
+
+Format arguments for each model is set in version 2,
+
+```
+BCpl="k-"; VGpl="r-"; LNpl="b-"; # Format arguments for BC, VG, LN models
+DBpl="r-"; BLpl="b-"; # Format arguments for DB, BL models
+```
+
+and from version 3,
+
+```
+col = "krbgmc"; # Line color is set in this order
+```
+
