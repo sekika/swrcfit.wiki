@@ -2,7 +2,7 @@
 [SWRC Fit](http://swrcfit.sourceforge.net/jp/) を使って土壌水分特性曲線（水分保持曲線）を回帰する。
 これが、入力画面である。
 
-![入力画面](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig2.png)
+![入力画面](https://raw.githubusercontent.com/sekika/swrcfit-web/master/img/fig2j.png)
 
 入力データは、次のような土壌水分特性データをテキストボックスに貼り付ける。
 Microsoft Excel のような表計算ソフトのスプレッドシートから、データをコピーしてそのまま貼り付けることができる。
