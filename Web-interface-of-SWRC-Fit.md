@@ -51,10 +51,10 @@ In the result screen, the result of the nonlinear fit is shown like this.
  The models, equations, parameters, R<sup>2</sup>, and AIC values are
 shown in tabular form, and the fitting curves with measured data points
 are also shown in a graph. 
-The accuracy of the fit with different models can be compared in both
-R<sup>2</sup> AIC values.
+The accuracy of the fit with different models can be compared in
+R<sup>2</sup> and AIC values, and also by the fitting curves.
 For comparing models with different numbers of parameters, AIC is a better
-indicator than R<sup>2</sup> for selecting the model.
+indicator than R<sup>2</sup>.
 The description of the soil sample and the original data is also displayed in the results screen
 so that the users can print out and store all the necessary information.
 
