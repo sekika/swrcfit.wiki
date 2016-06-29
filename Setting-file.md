@@ -142,6 +142,17 @@ aic=0; # Show AIC (Akaike information criterion) (0=no, 1=yes)
 bic=0; # Show BIC (Bayesian information criterion) (0=no, 1=yes)
 ```
 
+These parameters control which result to show as the output.
+AIC ([Akaike's information criterion](https://en.wikipedia.org/wiki/Akaike_information_criterion) and
+BIC ([Bayesian information criterion](https://en.wikipedia.org/wiki/Bayesian_information_criterion)
+or Schwarz criterion show criteria for selecting among the models.
+The model with the lowest AIC or BIC is preferred.
+To select a model from different models having different numbers of parameters,
+the goodness of fit, R^2 and RMSE, is not a good measure because they do not take
+the numbers of parameter in account and overfitted model may be selected.
+Both BIC and AIC resolve this problem by introducing a penalty term for the number of
+parameters in the model; the penalty term is larger in BIC than in AIC.
+
 ```
 # Figure options (from version 2.0)
 ```
