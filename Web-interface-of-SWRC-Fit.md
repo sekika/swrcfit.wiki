@@ -35,12 +35,13 @@ texture, and name can be written. The description written here appears
 in the results screen. The model can be selected from the 6 models shown,
 where unimodal models are selected by default.
 The calculation options of &theta;<sub>r</sub> = 0
-can be set by checking appropriate boxes. After that, the
-calculation starts by pressing the "Calculate" button.
+can be set by checking the appropriate box.
 In the Figure option, "Show only one model" is selected, which means
 that out of all the fitted models, only the best model with the minimum
 AIC (Akaike's Information Criterion) is shown in the figure.
 Remove the check if you want to show all the fitted curves.
+
+The calculation starts by pressing the "Calculate" button.
 
 In the result screen, the result of the nonlinear fit is shown like this.
 
