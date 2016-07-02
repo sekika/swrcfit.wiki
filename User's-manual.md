@@ -2,7 +2,7 @@ Here is a list of user's manual of [SWRC Fit](http://swrcfit.sourceforge.net/) f
 
 |Version |Date | English | 日本語|
 |--------|-----|---------|---------|
-|3.0 (Developing) |Today |[README.md](https://github.com/sekika/swrcfit/blob/master/README.md) |[マニュアル](https://github.com/sekika/swrcfit/blob/master/README.ja.md)|
+|3.0 (Developing) |Today |[README.md](https://github.com/sekika/swrcfit/blob/master/doc/en/README.md) |[マニュアル](https://github.com/sekika/swrcfit/blob/master/doc/ja/README.md)|
 |2.1     |2015-09-23 |[README.md](https://github.com/sekika/swrcfit/blob/v2.1/README.md)|[マニュアル](https://github.com/sekika/swrcfit/blob/v2.1/README.ja.md)|
 |2.0     |2015-06-07 |[README.md](https://github.com/sekika/swrcfit/blob/v2.0/README.md)|[マニュアル](https://github.com/sekika/swrcfit/blob/v2.0/README.ja.md)|
 |1.3     |2014-09-07 |[README.md](https://github.com/sekika/swrcfit/blob/v1.3/README.md)||
