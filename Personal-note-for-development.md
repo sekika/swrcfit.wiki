@@ -48,17 +48,3 @@ brew uninstall swrcfit; wget http://seki.webmasters.gr.jp/swrc/install.txt; sh i
 * [Send pull request](https://github.com/Homebrew/brew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md) of swrcfit.rb to homebrew/science ([History](https://github.com/Homebrew/homebrew-science/commits?author=sekika))
 * [Check pull request](https://github.com/Homebrew/homebrew-science/pulls)
 * Announce at Swrcfit-release ML
-
-## Warning messages in octave
-* "warning: X11 DISPLAY environment variable not set"
-* -W option will become similar to --no-window-system option: [patch](http://hg.savannah.gnu.org/hgweb/octave/rev/8d188159ce5f) on 19 Jun 2013
-* Rewriting to `#!/usr/bin/octave -qf --no-window-system` doesn't work.
-* warning: print.m: epstool binary is not available. Some output formats are not available. (when using gnuplot on server)
-* warning: print.m: fig2dev binary is not available. Some output formats are not available.
-* warning: print.m: pstoedit binary is not available.
-* `aptitude install epstool fig2ps pstoedit` => OK
-
-## My gist
-* [chmod git](https://gist.github.com/sekika/b33c9228801b27897a79)
-* [HOmebrew-science update](https://gist.github.com/sekika/d3ba674ca4ca17660a32)
-* [Homebrew-science change commit](https://gist.github.com/sekika/2b7800be91c9d42abcca)
