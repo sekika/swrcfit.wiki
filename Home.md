@@ -7,4 +7,4 @@
 ## For Development
 * [[Feature request]]
 * [[Link]]
-* [[Personal note for development]]
+
