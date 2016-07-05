@@ -1,10 +1,6 @@
-# SWRC Fit Online Documents
+# SWRC Fit wiki
 
-## Documents for users
 * [[User's manual]] and supplementary files
-* [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
-
-## For Development
 * [[Feature request]]
-* [[Link]]
+* [Question](https://github.com/sekika/swrcfit/issues?q=is%3Aissue+label%3Aquestion)
 
